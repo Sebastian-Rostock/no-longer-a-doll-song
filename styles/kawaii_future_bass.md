@@ -46,14 +46,14 @@ bright kawaii future bass, cheerful neon-pop, uplifting symphonic elements, swee
 ![](covers/kawaii_future_bass_2.webp)
 ![](covers/kawaii_future_bass_3.webp)
 
-```text
+````text
 SUBJECT: Rebecca from Once Human. Use the attached reference image for face, hairstyle and complete outfit; kawaii-goth pastel twist. Eyes OPEN, playful flirty wink, finger raised in a teasing "stop" gesture. Subtle succubus hints in cute form: tiny bat-wing hair clips and a small heart-tipped tail charm on her belt. Adorable, sweet, clearly lovable.
 ENVIRONMENT: Pastel dream room with floating hearts, a giant cute "STOP" sign bubble, sparkling symphonic confetti.
 LIGHT & FX: Pink-violet glow, sparkle chimes, heart particles drifting toward her.
 COLOR PALETTE: Candy pink #FF6FB5, plum #8E4FBF, cream #FFF4E6, soft black #2B1E33, cherry #FF3D6E.
 TYPOGRAPHY: Title "NO LONGER A DOLL" in bubbly rounded font with a little bat-wing ornament. Tagline "Go no further!" in a bold comic speech bubble.
 STYLE: Kawaii anime pop illustration, cute-mischievous, polished, 1:1.
-```
+````
 
 ---
 

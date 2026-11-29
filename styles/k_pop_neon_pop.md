@@ -12,14 +12,12 @@ Verspielt, bunt und elektrisierend. Mit seinen Arcade-Sounds und Gaming-Effekten
 #### Variante 01
 
 [➜ 16 - No Longer a Doll (K-Pop Neon-Pop)](https://suno.com/s/rYmmggvZoCRFQqwq)
-12-1 (gut)
 
 ````text
 Ultra-bright K-pop, neon-pop aesthetic, electronic gaming sfx, Bouncy tempo, rapid-fire rapping verses, Sultry R&B pre-chorus with lush harmonies, Explosive synth-driven pop chorus, earworm hook, Sleek, youthful female vocals, cheerful, euphoric, seductive delivery, 135 bpm, C# minor
 ````
 
 #### Variante 02
-12-3 (ok pop dance)
 
 [➜ 16_02 - No Longer a Doll (K-Pop Neon-Pop)](https://suno.com/s/KJxgQOQOnABqkSCo)
 
