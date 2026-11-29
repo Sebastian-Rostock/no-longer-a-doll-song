@@ -11,7 +11,7 @@ Verspielt, bunt und elektrisierend. Mit seinen Arcade-Sounds und Gaming-Effekten
 
 #### Variante 01
 
-[➜ 16 - No Longer a Doll (K-Pop Neon-Pop)](https://suno.com/s/rYmmggvZoCRFQqwq)
+[➜ No Longer a Doll (K-Pop Neon-Pop)](https://suno.com/s/rYmmggvZoCRFQqwq)
 
 ````text
 Ultra-bright K-pop, neon-pop aesthetic, electronic gaming sfx, Bouncy tempo, rapid-fire rapping verses, Sultry R&B pre-chorus with lush harmonies, Explosive synth-driven pop chorus, earworm hook, Sleek, youthful female vocals, cheerful, euphoric, seductive delivery, 135 bpm, C# minor
@@ -19,7 +19,7 @@ Ultra-bright K-pop, neon-pop aesthetic, electronic gaming sfx, Bouncy tempo, rap
 
 #### Variante 02
 
-[➜ 16_02 - No Longer a Doll (K-Pop Neon-Pop)](https://suno.com/s/KJxgQOQOnABqkSCo)
+[➜ No Longer a Doll (K-Pop Neon-Pop · Alt 2)](https://suno.com/s/KJxgQOQOnABqkSCo)
 
 ````text
 K-pop neon-pop with bright arcade synths, electronic gaming sound effects, and a punchy synth-driven chorus; tight compressed drums and crisp digital transitions; sleek female vocals in a low, dark register, clipped rhythmic staccato phrasing, rapid-fire rap verses, sultry R&B pre-chorus harmonies, hooks doubled; bouncy dance-pop groove at 124 BPM, explosive chorus built around an earworm hook

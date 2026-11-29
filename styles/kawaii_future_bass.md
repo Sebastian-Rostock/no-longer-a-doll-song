@@ -11,7 +11,7 @@ Niedlich, liebevoll und zuckersüß – mit einem besitzergreifenden Unterton. D
 
 #### Variante 01
 
-[➜ 17 - No Longer a Doll (Kawaii Future Bass)](https://suno.com/s/4cQgouStoX806Z4t)
+[➜ No Longer a Doll (Kawaii Future Bass)](https://suno.com/s/4cQgouStoX806Z4t)
 
 ````text
 Future bass with cheerful neon-pop gloss; high, light female vocals, sweetly affectionate, gritty and strained, in call-and-response with backing voices; pumping sidechain compression; warm rich synths, sparkling chimes, happy brass accents, symphonic lifts, snappy layered claps, orchestral cymbal swells; playful syncopated dance-pop groove
@@ -19,7 +19,7 @@ Future bass with cheerful neon-pop gloss; high, light female vocals, sweetly aff
 
 #### Variante 02
 
-[➜ 17_02 - No Longer a Doll (Kawaii Future Bass)](https://suno.com/s/pIrP3eWtPW1SIS4t)
+[➜ No Longer a Doll (Kawaii Future Bass · Alt 2)](https://suno.com/s/pIrP3eWtPW1SIS4t)
 *(leider mit kleinem Textfehler bei „private“)*
 
 ````text
@@ -28,7 +28,7 @@ Kawaii future bass, neon-pop: upbeat four-on-the-floor bounce; sweet, affectiona
 
 #### Variante 03
 
-[➜ 17_03 - No Longer a Doll (Kawaii Future Bass)](https://suno.com/s/uZvxIB4pWby37Dw1)
+[➜ No Longer a Doll (Kawaii Future Bass · Alt 3)](https://suno.com/s/uZvxIB4pWby37Dw1)
 *(leider mit kleinem Textfehler bei „Mitsuko“ und „rewrites“)*
 
 ````text

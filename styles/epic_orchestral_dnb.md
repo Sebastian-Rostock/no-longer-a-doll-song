@@ -11,7 +11,7 @@ Rasend, siegreich, adrenalingeladen und triumphal. Dieser Stil markiert den ulti
 
 #### Variante 01
 
-[➜ 15 - No Longer a Doll (Epic Orchestral DnB)](https://suno.com/s/7squg4kbGndOjOD2)
+[➜ No Longer a Doll (Epic Orchestral DnB)](https://suno.com/s/7squg4kbGndOjOD2)
 
 ````text
 epic hybrid orchestral, cinematic drum and bass, uplifting fast symphonic strings, powerful brass, fast driving energetic beat, emotional soaring female vocals, triumphant
@@ -20,7 +20,7 @@ epic hybrid orchestral, cinematic drum and bass, uplifting fast symphonic string
 
 #### Variante 02
 
-[➜ 15_02 - No Longer a Doll (Epic Orchestral DnB)](https://suno.com/s/uJ3g2NHkhvoCGE2k)
+[➜ No Longer a Doll (Epic Orchestral DnB · Alt 2)](https://suno.com/s/uJ3g2NHkhvoCGE2k)
 
 ````text
 Epic hybrid orchestral cinematic drum and bass, fast driving breakbeat with uplifting symphonic strings and powerful brass, sidechained orchestral impacts, warm mid-range female vocals in whispered, hypnotic half-spoken talk-sing, soft and emotional with a soaring euphoric lift

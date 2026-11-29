@@ -11,7 +11,7 @@ Bedrohlich, intensiv und dramatisch. Der *Boss-Battle-Drop* unterstreicht die ro
 
 #### Variante 01
 
-[➜ 06 - No Longer a Doll (Dark Cinematic Cyber-Pop)](https://suno.com/s/W9tqsCJAA3ZHW4ke)
+[➜ No Longer a Doll (Dark Cinematic Cyber-Pop)](https://suno.com/s/W9tqsCJAA3ZHW4ke)
 *(leider mit kleinem Textfehler bei „Oh, I will heal you“)*
 
 ````text
@@ -20,7 +20,7 @@ Dark cinematic cyber-pop, eerie industrial pop; haunting female vocals move from
 
 #### Variante 02
 
-[➜ 06_02 - No Longer a Doll (Dark Cinematic Cyber-Pop)](https://suno.com/s/zchg5sRFPP02pNHc)
+[➜ No Longer a Doll (Dark Cinematic Cyber-Pop · Alt 2)](https://suno.com/s/zchg5sRFPP02pNHc)
 *(leider mit kleinem Textfehler bei „what am I doing“)*
 
 ````text
@@ -29,7 +29,7 @@ Cyber-pop, low-register haunting female vocals, hushed and close-mic with whispe
 
 #### Variante 03
 
-[➜ 06_03 - No Longer a Doll (Dark Cinematic Cyber-Pop)](https://suno.com/s/jsP53A28KtzKmq6v)
+[➜ No Longer a Doll (Dark Cinematic Cyber-Pop · Alt 3)](https://suno.com/s/jsP53A28KtzKmq6v)
 *(leider mit Textfehler bei „perfect five-five body“ und „human memories“)*
 
 ````text
@@ -38,7 +38,7 @@ Dark cinematic cyber-pop, eerie industrial pop; haunting female vocals in a warm
 
 #### Variante 04
 
-[➜ 06_04 - No Longer a Doll (Dark Cinematic Cyber-Pop)](https://suno.com/s/1Zb8GDtqP3CgrVLM)
+[➜ No Longer a Doll (Dark Cinematic Cyber-Pop · Alt 4)](https://suno.com/s/1Zb8GDtqP3CgrVLM)
 *(leider mit kleinem Textfehler bei „in my warm embrace“ und deutlichem bei „looking for the plug“)*
 
 ````text

@@ -11,7 +11,7 @@ Hoffnungsvoll, euphorisch, hell und befreiend. Dieser Stil betont die Heilung un
 
 #### Variante 01
 
-[➜ 13 - No Longer a Doll (Pop / Synth-Orchestral)](https://suno.com/s/PBFwfoZhlbXwF5tk)
+[➜ No Longer a Doll (Pop / Synth-Orchestral)](https://suno.com/s/PBFwfoZhlbXwF5tk)
 *(leider mit kleinem Textfehler bei „this coaster“)*
 
 ````text
@@ -20,7 +20,7 @@ Pop, pure-clear production, uplifting violins and warm bright synths over a soft
 
 #### Variante 02
 
-[➜ 13_02 - No Longer a Doll (Pop / Synth-Orchestral)](https://suno.com/s/AUC9qXWx6MTjB8ND)
+[➜ No Longer a Doll (Pop / Synth-Orchestral · Alt 2)](https://suno.com/s/AUC9qXWx6MTjB8ND)
 *(leider mit kleinem Textfehler bei „intertwine“ und „looking for the plug“)*
 
 ````text

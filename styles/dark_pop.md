@@ -10,7 +10,7 @@ Verführerisch, kontrolliert und geheimnisvoll. Dieser Stil passt perfekt zur *P
 ## Tracks & Style-Prompts
 
 #### Variante 01
-[➜ 03 - No Longer a Doll (Dark-Pop)](https://suno.com/s/OMwgtyyzVn9LyyHm)
+[➜ No Longer a Doll (Dark-Pop)](https://suno.com/s/OMwgtyyzVn9LyyHm)
 
 ````text
 A sleek, mid-tempo futuristic dark-pop track with a heavy, pulsating synth-bassline and an alluring, mysterious atmosphere. The production seamlessly blends a confident, rhythmic verse with breathy, seductive vocals into an explosive, club-ready chorus featuring a hypnotic synth hook. Smooth, polished female vocals with a dark, enchanting and powerful delivery
@@ -18,7 +18,7 @@ A sleek, mid-tempo futuristic dark-pop track with a heavy, pulsating synth-bassl
 
 #### Variante 02
 
-[➜ 03_02 - No Longer a Doll (Dark-Pop)](https://suno.com/s/Lb3RGPYaK5DZjDnB)
+[➜ No Longer a Doll (Dark-Pop · Alt 2)](https://suno.com/s/Lb3RGPYaK5DZjDnB)
 *(leider mit Textfehler bei „flowing into me“)*
 
 ````text
@@ -27,7 +27,7 @@ Dark-pop, mid-tempo pulse; heavy pulsating synth bass, hypnotic synth-hook and t
 
 #### Variante 03
 
-[➜ 03_03 - No Longer a Doll (Dark-Pop)](https://suno.com/s/GTiD6jbCWl78feU8)
+[➜ No Longer a Doll (Dark-Pop · Alt 3)](https://suno.com/s/GTiD6jbCWl78feU8)
 *(leider mit Textfehler bei „flowing into me“)*
 
 ````text

@@ -11,7 +11,7 @@ Schwerelos, fließend und futuristisch. Die schnellen Liquid-Drum-&-Bass-Beats p
 
 #### Variante 01
 
-[➜ 09 - No Longer a Doll (Cyber-Pop / Liquid DnB)](https://suno.com/s/sG8HGbWrLvfEt4fY)
+[➜ No Longer a Doll (Cyber-Pop / Liquid DnB)](https://suno.com/s/sG8HGbWrLvfEt4fY)
 
 ````text
 Cyber-pop, synth-wave with liquid drum-and-bass drive at 170–175 BPM; shimmering arpeggiated synths, deep sub-bass and liquid breakbeats; immersive digital atmosphere, euphoric electronic drop, spacious stereo depth; low, dark female vocals with a beautiful tone, doubled hooks and stacked harmonies on the “Oh-yeah?!” hook
@@ -19,7 +19,7 @@ Cyber-pop, synth-wave with liquid drum-and-bass drive at 170–175 BPM; shimmeri
 
 #### Variante 02
 
-[➜ 09_02 - No Longer a Doll (Cyber-Pop / Liquid DnB)](https://suno.com/s/jfJuFN1kwCGU3sfH)
+[➜ No Longer a Doll (Cyber-Pop / Liquid DnB · Alt 2)](https://suno.com/s/jfJuFN1kwCGU3sfH)
 *(leider mit kleinem Textfehler bei „poor“, „five-five“ und „longer a doll“)*
 
 ````text
@@ -28,7 +28,7 @@ Futuristic cyber-pop, mesmerizing synth-wave, liquid drum and bass elements, eup
 
 #### Variante 03
 
-[➜ 09_03 - No Longer a Doll (Cyber-Pop / Liquid DnB)](https://suno.com/s/3OnKIwqVkqg8DlI0)
+[➜ No Longer a Doll (Cyber-Pop / Liquid DnB · Alt 3)](https://suno.com/s/3OnKIwqVkqg8DlI0)
 *(leider mit kleinem Textfehler bei „a doll“ und „power-waves“)*
 
 ````text
@@ -37,7 +37,7 @@ Futuristic cyber-pop, mesmerizing synth-wave, liquid drum and bass elements, eup
 
 #### Variante 04
 
-[➜ 09_04 - No Longer a Doll (Cyber-Pop / Liquid DnB)](https://suno.com/s/ZuZWF4SU0ZgUb3mP)
+[➜ No Longer a Doll (Cyber-Pop / Liquid DnB · Alt 4)](https://suno.com/s/ZuZWF4SU0ZgUb3mP)
 *(leider mit kleinem Textfehler bei „all your stress“ und deutlich bei „I forgot“)*
 
 ````text

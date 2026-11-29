@@ -11,7 +11,7 @@ Staubig, unheilvoll, ungezähmt und treibend. Mit schwerem Stampfen, trockener S
 
 #### Variante 01
 
-[➜ 22 - No Longer a Doll (Outback Dark Country Rock)](https://suno.com/s/z0QkBHJwS2mUO2vJ)
+[➜ No Longer a Doll (Outback Dark Country Rock)](https://suno.com/s/z0QkBHJwS2mUO2vJ)
 
 ````text
 Outback Dark Country Rock, Gothic Americana; dry close-miked guitar amp and gritty slide resonator leads over boot percussion, heavy 808 sub-bass, and sharp lightning cracks; heavy stomping 96 BPM pulse; female vocals in a dark lower register, hushed and close-miked; dry guitar texture with a tight, clean vocal pocket.
@@ -19,7 +19,7 @@ Outback Dark Country Rock, Gothic Americana; dry close-miked guitar amp and grit
 
 #### Variante 02
 
-[➜ 22_02 - No Longer a Doll (Outback Dark Country Rock)](https://suno.com/s/0SvHtSMowdMGcatX)
+[➜ No Longer a Doll (Outback Dark Country Rock · Alt 2)](https://suno.com/s/0SvHtSMowdMGcatX)
 
 ````text
 Outback Dark Country Rock, Gothic Americana: gritty slide resonator guitar leads over dry close-miked amp, boot-stomp percussion, heavy 808 sub-bass and sharp lightning-crack accents; tight clean vocal pocket, dark 96 BPM stomping pulse; female voice with a wide range, climbing to powerful full-voice high-note belts

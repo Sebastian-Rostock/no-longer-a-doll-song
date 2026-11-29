@@ -11,7 +11,7 @@ Hektisch, überdreht, chaotisch und elektrisierend. Dieser Stil vertont die Syst
 
 #### Variante 01
 
-[➜ 10 - No Longer a Doll (K-Pop Glitch-Core)](https://suno.com/s/WTkbz3hifHN7JDyv)
+[➜ No Longer a Doll (K-Pop Glitch-Core)](https://suno.com/s/WTkbz3hifHN7JDyv)
 
 ````text
 K-pop glitch-core, youthful female vocals with playful, glitchy and high-voltage delivery; whispered ad-libs between lines, wide-range rapid-fire rap climbing into top notes, stacked harmonies lifting the euphoric hyper-pop chorus; chaotic yet precisely engineered production; high-energy, frantic 160 bpm pulse in D major; bright electronic video-game sound effects, digital vocal chops, shimmering synths and an addictive earworm melody
@@ -19,7 +19,7 @@ K-pop glitch-core, youthful female vocals with playful, glitchy and high-voltage
 
 #### Variante 02
 
-[➜ 10_02 - No Longer a Doll (K-Pop Glitch-Core)](https://suno.com/s/AhF01yy1KqATx9M9)
+[➜ No Longer a Doll (K-Pop Glitch-Core · Alt 2)](https://suno.com/s/AhF01yy1KqATx9M9)
 
 ````text
 A high-energy, maximalist K-pop glitch-core track with rapid, frantic tempos and bright electronic video-game sound effects, The production is chaotic yet precisely engineered, shifting from a sassy, rapid-fire rap verse with digital vocal chops to an euphoric, hyper-pop chorus with shimmering synths and an addictive earworm melody, Youthful female vocals with a playful, glitchy and high-voltage delivery, 160 bpm, D major
@@ -27,7 +27,7 @@ A high-energy, maximalist K-pop glitch-core track with rapid, frantic tempos and
 
 #### Variante 03
 
-[➜ 10_03 - No Longer a Doll (K-Pop Glitch-Core)](https://suno.com/s/gO17y2210j5DI7QN)
+[➜ No Longer a Doll (K-Pop Glitch-Core · Alt 3)](https://suno.com/s/gO17y2210j5DI7QN)
 *(leider mit kleinem Textfehler bei „five-five“ und „your high-voltage“)*
 
 ````text

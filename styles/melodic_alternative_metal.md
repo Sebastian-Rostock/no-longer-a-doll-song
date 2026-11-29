@@ -11,7 +11,7 @@ Kathartisch, kraftvoll, rebellisch und emotional geladen. Angelehnt an den *Once
 
 #### Variante 01
 
-[➜ 20 - No Longer a Doll (Melodic Alternative Metal)](https://suno.com/s/CfNCZUpPhYUllW3v)
+[➜ No Longer a Doll (Melodic Alternative Metal)](https://suno.com/s/CfNCZUpPhYUllW3v)
 
 ````text
 Dark melodic rock, cinematic alternative metal with ethereal female lead vocals, delicate piano and clean guitar intro erupting into heavy distorted riffs and driving double-kick accents; passionate full-voice belt on the chorus, haunting harmonies, raw emotional power, 128 BPM, C minor
@@ -19,7 +19,7 @@ Dark melodic rock, cinematic alternative metal with ethereal female lead vocals,
 
 #### Variante 02
 
-[➜ 20_02 - No Longer a Doll (Melodic Alternative Metal)](https://suno.com/s/bOFEP7hX6Nd6219S)
+[➜ No Longer a Doll (Melodic Alternative Metal · Alt 2)](https://suno.com/s/bOFEP7hX6Nd6219S)
 
 ````text
 Dark melodic rock, cinematic alternative metal; wide reverb brings low, dark crooning legato phrases forward before a dense chorus swell; delicate piano and clean guitar intro erupts into heavy distorted riffs and driving double-kick accents, with C minor harmonies; 128 BPM, propulsive half-time pulse; ethereal female lead vocals, restrained lower-register verses, passionate full-voice belt on the chorus, haunting harmonies, raw emotional power; whispered intro, rising pre-chorus, soft fading outro
@@ -27,7 +27,7 @@ Dark melodic rock, cinematic alternative metal; wide reverb brings low, dark cro
 
 #### Variante 03
 
-[➜ 20_03 - No Longer a Doll (Melodic Alternative Metal)](https://suno.com/s/HMdItKhKCVfBbBa5)
+[➜ No Longer a Doll (Melodic Alternative Metal · Alt 3)](https://suno.com/s/HMdItKhKCVfBbBa5)
 *(leider mit kleinem Textfehler bei „stress“)*
 
 ````text

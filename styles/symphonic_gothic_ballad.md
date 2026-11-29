@@ -11,7 +11,7 @@ Tragisch, verletzlich, emotional und schmerzlich-schön. Dieser Stil vertont die
 
 #### Variante 01
 
-[➜ 12 - No Longer a Doll (Symphonic Gothic Ballad)](https://suno.com/s/q86bOANGjq5fDzgT)
+[➜ No Longer a Doll (Symphonic Gothic Ballad)](https://suno.com/s/q86bOANGjq5fDzgT)
 
 ````text
 Symphonic gothic pop ballad with sweeping orchestral strings, warm cinematic piano, emotional cello, ambient harp, and deep sub-bass; tender, vulnerable female vocals spanning a wide range, climbing into powerful full-voice belts with gang-vocal shouts on the hook; measured cinematic ballad pulse; lush reverb
@@ -19,7 +19,7 @@ Symphonic gothic pop ballad with sweeping orchestral strings, warm cinematic pia
 
 #### Variante 02
 
-[➜ 12_02 - No Longer a Doll (Symphonic Gothic Ballad)](https://suno.com/s/8oAmWI6DfLLtZoyF)
+[➜ No Longer a Doll (Symphonic Gothic Ballad · Alt 2)](https://suno.com/s/8oAmWI6DfLLtZoyF)
 *(leider mit kleinem Textfehler bei „five-five“)*
 
 ````text
@@ -28,7 +28,7 @@ Symphonic gothic pop ballad, warm mid-range female vocals, tender and vulnerable
 
 #### Variante 03
 
-[➜ 12_03 - No Longer a Doll (Symphonic Gothic Ballad)](https://suno.com/s/WBt1jayPnxuA63lX)
+[➜ No Longer a Doll (Symphonic Gothic Ballad · Alt 3)](https://suno.com/s/WBt1jayPnxuA63lX)
 *(leider mit kleinem Textfehler bei „doing“, „rising“, „all your energy“ und „territory“)*
 
 ````text

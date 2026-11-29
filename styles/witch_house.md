@@ -9,7 +9,7 @@ Düster, beklemmend, ritualhaft und geisterhaft. Dieser Stil vertont das **Intro
 
 #### Variante 01
 
-[➜ 01 - No Longer a Doll (Witch House)](https://suno.com/s/Jn910SbLn8lo5PHM)
+[➜ No Longer a Doll (Witch House)](https://suno.com/s/Jn910SbLn8lo5PHM)
 
 ````text
 Witch house, cyber goth: distorted Reese bass, dark ritual beats and eerie synth pulses; industrial shadow textures, glitch cuts and a haunting tech-atmosphere; warm mid-range ghost vocals, hushed and close-mic; 90 BPM, F minor, slow lurching pulse
@@ -17,7 +17,7 @@ Witch house, cyber goth: distorted Reese bass, dark ritual beats and eerie synth
 
 #### Variante 02
 
-[➜ 01_02 - No Longer a Doll (Witch House)](https://suno.com/s/6HpcbqiFsG1PEXHQ)
+[➜ No Longer a Doll (Witch House · Alt 2)](https://suno.com/s/6HpcbqiFsG1PEXHQ)
 *(leider mit Textfehler bei „before“)*
 
 ````text
@@ -27,7 +27,7 @@ Witch house, cyber goth with industrial-shadow production and haunting tech-atmo
 #### Variante 03
 *(leider mit Textfehler bei „before“ und „deep“)*
 
-[➜ 01_03 - No Longer a Doll (Witch House)](https://suno.com/s/PfJzRcklwtGFcMyU)
+[➜ No Longer a Doll (Witch House · Alt 3)](https://suno.com/s/PfJzRcklwtGFcMyU)
 
 ````text
 Witch house, cyber goth; hypnotic midtempo club stomp with dark ritual drum pulses;
@@ -38,7 +38,7 @@ industrial-shadowed textures, haunting tech atmosphere, shimmering hyper-pop cho
 
 #### Variante 04
 
-[➜ 01_04 - No Longer a Doll (Witch House)](https://suno.com/s/uHdhqX6eZbITWiW7)
+[➜ No Longer a Doll (Witch House · Alt 4)](https://suno.com/s/uHdhqX6eZbITWiW7)
 
 ````text
 Witch house, cyber goth;
@@ -51,7 +51,7 @@ hypnotic midtempo club stomp
 
 #### Variante 05
 
-[➜ 01_05 - No Longer a Doll (Witch House)](https://suno.com/s/vxiYFJZEQtb1FLCw)
+[➜ No Longer a Doll (Witch House · Alt 5)](https://suno.com/s/vxiYFJZEQtb1FLCw)
 
 ````text
 Witch house, cyber goth;
@@ -63,7 +63,7 @@ spoken bridge builds into a shouted final refrain, then a soft vocal fade
 
 #### Variante 06
 
-[➜ 01_06 - No Longer a Doll (Witch House)](https://suno.com/s/IQv2zUiC65CXWhG0)
+[➜ No Longer a Doll (Witch House · Alt 6)](https://suno.com/s/IQv2zUiC65CXWhG0)
 
 ````text
 Witch house, cyber goth: distorted Reese bass, dark ritual beats and eerie synth pulses;
@@ -74,7 +74,7 @@ warm mid-range ghost vocals, hushed and close-mic;
 
 #### Variante 07
 
-[➜ 01_07 - No Longer a Doll (Witch House)](https://suno.com/s/tpm0nddItVhmTh9Q)
+[➜ No Longer a Doll (Witch House · Alt 7)](https://suno.com/s/tpm0nddItVhmTh9Q)
 
 ````text
 Witch house, cyber goth: distorted Reese bass, dark ritual beats and eerie synth pulses;

@@ -11,7 +11,7 @@ Intim, warm, geborgen und sanft. Dieser Stil unterstreicht den **Pre-Chorus** (*
 
 #### Variante 01
 
-[➜ 04 - No Longer a Doll (Dreamy Electropop)](https://suno.com/s/huf3KIq99qzgY8bU)
+[➜ No Longer a Doll (Dreamy Electropop)](https://suno.com/s/huf3KIq99qzgY8bU)
 *(leider mit kleinem Textfehler bei „in the night“)*
 
 ````text
@@ -20,7 +20,7 @@ Dreamy electropop, glowing analog synths, soft electronic heartbeat rhythm, lo-f
 
 #### Variante 02
 
-[➜ 04_02 - No Longer a Doll (Dreamy Electropop)](https://suno.com/s/KYcp1l97zEQ43rnH)
+[➜ No Longer a Doll (Dreamy Electropop · Alt 2)](https://suno.com/s/KYcp1l97zEQ43rnH)
 
 ````text
 Dreamy electropop, 110 BPM soft heartbeat pulse, glowing analog synths over a lo-fi pop beat, intimate breathy female talk-sing in a soft register with clean angelic tone and whispered ad-libs between lines, warm embrace ambience, rising melodic chorus with a catchy hook

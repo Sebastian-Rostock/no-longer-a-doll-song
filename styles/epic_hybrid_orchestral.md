@@ -11,7 +11,7 @@ Triumphierend, heroisch, gewaltig und liebevoll. Dieser Stil macht die finale Ve
 
 #### Variante 01
 
-[➜ 14 - No Longer a Doll (Epic Hybrid Orchestral)](https://suno.com/s/iXlIIQVsFTdmZvNx)
+[➜ No Longer a Doll (Epic Hybrid Orchestral)](https://suno.com/s/iXlIIQVsFTdmZvNx)
 *(leider mit kleinem Textfehler bei „your eyes“, „I forgot“ und „out of the dark“)*
 
 ````text
@@ -21,7 +21,7 @@ epic hybrid orchestral, cinematic cyber-pop, thomas bergersen style, uplifting o
 
 #### Variante 02
 
-[➜ 14_02 - No Longer a Doll (Epic Hybrid Orchestral)](https://suno.com/s/bdFpaxbRWTEZq8j3)
+[➜ No Longer a Doll (Epic Hybrid Orchestral · Alt 2)](https://suno.com/s/bdFpaxbRWTEZq8j3)
 *(leider mit kleinem Textfehler bei „Your high-voltage power“ und „territory“)*
 
 ````text
@@ -30,7 +30,7 @@ Cinematic cyber-pop with orchestral hybrid production, punchy percussion mix; hi
 
 #### Variante 03
 
-[➜ 14_03 - No Longer a Doll (Epic Hybrid Orchestral)](https://suno.com/s/f6JRh9XEzSCYt4Ol)
+[➜ No Longer a Doll (Epic Hybrid Orchestral · Alt 3)](https://suno.com/s/f6JRh9XEzSCYt4Ol)
 *(leider mit kleinem Textfehler bei „“)*
 
 ````text
@@ -39,7 +39,7 @@ Cinematic cyber-pop with epic hybrid orchestral scale; sidechain-pulsed synth la
 
 #### Variante 04
 
-[➜ 14_04 - No Longer a Doll (Epic Hybrid Orchestral)](https://suno.com/s/1os7x4nzj7IOsytF)
+[➜ No Longer a Doll (Epic Hybrid Orchestral · Alt 4)](https://suno.com/s/1os7x4nzj7IOsytF)
 *(leider mit kleinem Textfehler bei „heal you“)*
 
 ````text

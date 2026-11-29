@@ -11,7 +11,7 @@ Unschuldig-süß vs. gefährlich. Der Kontrast zwischen einer klaren, engelhafte
 
 #### Variante 01
 
-[➜ 05 - No Longer a Doll (Angel-Vocal Cyber-Pop)](https://suno.com/s/vD2csKhJztck1xjr)
+[➜ No Longer a Doll (Angel-Vocal Cyber-Pop)](https://suno.com/s/vD2csKhJztck1xjr)
 *(leider mit kleinem Textfehler bei „far behind“)*
 
 ````text
@@ -20,7 +20,7 @@ Cyber-pop with industrial pop edges; clear, angelic young female vocals range fr
 
 #### Variante 02
 
-[➜ 05_02 - No Longer a Doll (Angel-Vocal Cyber-Pop)](https://suno.com/s/q2iy70GCvDXJGZ80)
+[➜ No Longer a Doll (Angel-Vocal Cyber-Pop · Alt 2)](https://suno.com/s/q2iy70GCvDXJGZ80)
 *(leider mit kleinem Textfehler bei „I’m looking“ und „Always in your territory“)*
 
 ````text
@@ -29,7 +29,7 @@ Cyber-pop with industrial pop edges; clear angelic female vocals in a low, dark 
 
 #### Variante 03
 
-[➜ 05_03 - No Longer a Doll (Angel-Vocal Cyber-Pop)](https://suno.com/s/3uofMsX5G9wJo44P)
+[➜ No Longer a Doll (Angel-Vocal Cyber-Pop · Alt 3)](https://suno.com/s/3uofMsX5G9wJo44P)
 *(leider mit kleinem Textfehler bei „from the cradle“ und „Perfect ending“)*
 
 ````text

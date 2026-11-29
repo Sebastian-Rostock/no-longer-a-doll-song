@@ -11,7 +11,7 @@ Energiegeladen, abwechslungsreich und schillernd. Die schnellen Genre-Wechsel sp
 
 #### Variante 01
 
-[➜ 11 - No Longer a Doll (Maximalist K-Pop / EDM)](https://suno.com/s/r2B5KqbidouNkYrX)
+[➜ No Longer a Doll (Maximalist K-Pop / EDM)](https://suno.com/s/r2B5KqbidouNkYrX)
 
 ````text
 A slick, maximalist K-pop track that genre-hops with precision and style, explosive, synth-driven pop chorus with an ear worm hook, female solo, High-energy dance / EDM, Cyberpunk, Heavy synth bass, Bright digital synths, Crisp percussion, Sassy vocals, Melodic rapping – Polished harmonies, Emotional bridge
@@ -19,7 +19,7 @@ A slick, maximalist K-pop track that genre-hops with precision and style, explos
 
 #### Variante 02
 
-[➜ 11_02 - No Longer a Doll (Maximalist K-Pop / EDM)](https://suno.com/s/OaGxrXJXMRsQ5TFo)
+[➜ No Longer a Doll (Maximalist K-Pop / EDM · Alt 2)](https://suno.com/s/OaGxrXJXMRsQ5TFo)
 
 ````text
 K-pop high-energy dance/EDM with a synth-driven pop chorus, heavy synth bass, bright digital synths, and crisp percussion; polished maximalist production with genre-hopping transitions, layered harmonies, and a rapid breakbeat-pop pulse; sassy female vocals shift from rapid-fire melodic rap and hushed close-mic lines to climbing top notes, doubled hooks, and an emotional bridge
@@ -27,7 +27,7 @@ K-pop high-energy dance/EDM with a synth-driven pop chorus, heavy synth bass, br
 
 #### Variante 03
 
-[➜ 11_03 - No Longer a Doll (Maximalist K-Pop / EDM)](https://suno.com/s/471twObCxEqfOugY)
+[➜ No Longer a Doll (Maximalist K-Pop / EDM · Alt 3)](https://suno.com/s/471twObCxEqfOugY)
 *(leider mit kleinem Textfehler bei „human memories“)*
 
 ````text
@@ -36,7 +36,7 @@ K-pop high-energy dance/EDM with a synth-driven pop chorus, heavy synth bass, br
 
 #### Variante 04
 
-[➜ 11_04 - No Longer a Doll (Maximalist K-Pop / EDM)](https://suno.com/s/Owl4pgQ76mgKQdpJ)
+[➜ No Longer a Doll (Maximalist K-Pop / EDM · Alt 4)](https://suno.com/s/Owl4pgQ76mgKQdpJ)
 *(leider mit kleinem Textfehler bei „intertwine“ und „always“)*
 
 ````text

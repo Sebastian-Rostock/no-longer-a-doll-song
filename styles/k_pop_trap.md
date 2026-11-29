@@ -11,7 +11,7 @@ Dominant, frech (sassy) und machtvoll. Dieser Stil zeigt Rebecca als selbstbewus
 
 #### Variante 01
 
-[➜ 08 - No Longer a Doll (K-Pop Trap)](https://suno.com/s/hIeP9Y08vFPcOJR7)
+[➜ No Longer a Doll (K-Pop Trap)](https://suno.com/s/hIeP9Y08vFPcOJR7)
 *(leider mit kleinem Textfehler bei „intertwine“, „rewrites“ und „swallow“)*
 
 ````text
@@ -20,7 +20,7 @@ A heavy, swagger-filled K-pop trap track with booming sub-bass stabs and crisp, 
 
 #### Variante 02
 
-[➜ 08_02 - No Longer a Doll (K-Pop Trap)](https://suno.com/s/AraNebsOjW6yuqI2)
+[➜ No Longer a Doll (K-Pop Trap · Alt 2)](https://suno.com/s/AraNebsOjW6yuqI2)
 *(leider mit kleinem Textfehler bei „stress“ und „memories“)*
 
 ````text
@@ -29,7 +29,7 @@ K-pop trap, heavy half-time bounce with a swagger-filled drive; confident, bold,
 
 #### Variante 03
 
-[➜ 08_03 - No Longer a Doll (K-Pop Trap)](https://suno.com/s/aTul0MoqOX8IUAlu)
+[➜ No Longer a Doll (K-Pop Trap · Alt 3)](https://suno.com/s/aTul0MoqOX8IUAlu)
 *(leider mit kleinem Textfehler bei „little“, „as your poor“ und „no escape“)*
 
 ````text
@@ -38,7 +38,7 @@ K-pop trap, heavy half-time bounce, fierce, swagger-filled verses shifting into 
 
 #### Variante 04
 
-[➜ 08_04 - No Longer a Doll (K-Pop Trap)](https://suno.com/s/GBRW2sKPtldBuo8W)
+[➜ No Longer a Doll (K-Pop Trap · Alt 4)](https://suno.com/s/GBRW2sKPtldBuo8W)
 *(leider mit kleinem Textfehler bei „me and you“, „five-five“, „companion“ und „high-voltage power“)*
 
 ````text

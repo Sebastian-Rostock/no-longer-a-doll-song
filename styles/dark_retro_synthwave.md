@@ -11,7 +11,7 @@ Nostalgisch, pulsierend, geheimnisvoll und nächtlich. Dieser Stil greift die 80
 
 #### Variante 01
 
-[➜ 21 - No Longer a Doll (Dark Retro Synthwave)](https://suno.com)
+[➜ No Longer a Doll (Dark Retro Synthwave)](https://suno.com)
 
 ````text
 Dark retro synthwave, 1980s analog sci-fi soundtrack pulse, rolling arpeggiated Juno bassline, gated reverb snare, lush warm analog pads; cool, alluring female vocals with sleek 80s reverb and doubled chorus hooks, hypnotic nocturnal drive, 118 BPM, A minor
@@ -19,7 +19,7 @@ Dark retro synthwave, 1980s analog sci-fi soundtrack pulse, rolling arpeggiated 
 
 #### Variante 02
 
-[➜ 21_02 - No Longer a Doll (Dark Retro Synthwave)](https://suno.com)
+[➜ No Longer a Doll (Dark Retro Synthwave · Alt 2)](https://suno.com)
 
 ````text
 Outrun darksynth meets dreamy 80s pop, pulsing analog synthesizers, shimmering retro lead melody, crisp electronic drums; smooth, mysterious female vocals with breathy phrasing and soaring melodic chorus, cinematic midnight atmosphere, 122 BPM, F# minor

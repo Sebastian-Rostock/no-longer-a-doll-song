@@ -11,7 +11,7 @@ Hypnotisch, schattig, geflüstert und lauernd. Dieser Stil spiegelt das langsame
 
 #### Variante 01
 
-[➜ 02 - No Longer a Doll (Darkwave Trip-Hop)](https://suno.com/s/5QusrBd5N4HfADfD)
+[➜ No Longer a Doll (Darkwave Trip-Hop)](https://suno.com/s/5QusrBd5N4HfADfD)
 
 ````text
 Darkwave trip-hop, slow stalking beat with industrial metal percussion and distorted synth pulses, lush shadowy harmonies, mechanical distortion and a wide, climbing female whisper kept close-mic and hushed
@@ -19,7 +19,7 @@ Darkwave trip-hop, slow stalking beat with industrial metal percussion and disto
 
 #### Variante 02
 
-[➜ 02_02 - No Longer a Doll (Darkwave Trip-Hop)](https://suno.com/s/eFNxdJ6BcvAdJ9Fa)
+[➜ No Longer a Doll (Darkwave Trip-Hop · Alt 2)](https://suno.com/s/eFNxdJ6BcvAdJ9Fa)
 
 ````text
 Darkwave with trip-hop undercurrent: syncopated trip-hop beat, industrial metal percussion, mechanical distortion, and lush shadowed synths; high, light female vocals in a hushed, close-mic whisper, layered octave doubles and haunting harmonies; hypnotic midtempo syncopation; tape-echo repeats trail through a dark, spacious mix
@@ -28,7 +28,7 @@ Darkwave with trip-hop undercurrent: syncopated trip-hop beat, industrial metal 
 ---
 #### Variante 03
 
-[➜ 02_03 - No Longer a Doll (Darkwave Trip-Hop)](https://suno.com/s/ffa8XguvYTzZNpF0)
+[➜ No Longer a Doll (Darkwave Trip-Hop · Alt 3)](https://suno.com/s/ffa8XguvYTzZNpF0)
 *(leider mit kleinem Textfehler bei „into me“)*
 
 ````text

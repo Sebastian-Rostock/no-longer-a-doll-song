@@ -11,7 +11,7 @@ Aggressiv, treibend, kompromisslos und dominant. Dieser Stil betont *I'll drive 
 
 #### Variante 01
 
-[➜ 07 - No Longer a Doll (Drift / Cyberpunk Phonk)](https://suno.com/s/c1tbXKo7jPyHPyNa)
+[➜ No Longer a Doll (Drift / Cyberpunk Phonk)](https://suno.com/s/c1tbXKo7jPyHPyNa)
 
 ````text
 Drift phonk with lo-fi tape grit and rough saturation; relentless four-on-the-floor drive; high, light-register female vocals, menacing yet crooned in legato phrases, dry and upfront; distorted 808 bass, dark cowbell melody, and high-octane electronic synths
@@ -19,7 +19,7 @@ Drift phonk with lo-fi tape grit and rough saturation; relentless four-on-the-fl
 
 #### Variante 02
 
-[➜ 07_02 - No Longer a Doll (Drift / Cyberpunk Phonk)](https://suno.com/s/WmvO4ap4Ry3OntoI)
+[➜ No Longer a Doll (Drift / Cyberpunk Phonk · Alt 2)](https://suno.com/s/WmvO4ap4Ry3OntoI)
 *(leider mit kleinem Textfehler bei „Perfect ending“)*
 
 ````text
@@ -28,7 +28,7 @@ Drift phonk, clipped 808 saturation, distorted 808 bass and a dark cowbell melod
 
 #### Variante 03
 
-[➜ 07_03 - No Longer a Doll (Drift / Cyberpunk Phonk)](https://suno.com/s/LXX9CT54W3ZN6dj9)
+[➜ No Longer a Doll (Drift / Cyberpunk Phonk · Alt 3)](https://suno.com/s/LXX9CT54W3ZN6dj9)
 *(leider mit kleinem Textfehler bei „intertwine“)*
 
 ````text
@@ -37,7 +37,7 @@ Cyberpunk phonk, aggressive drift phonk, distorted 808 bass, dark cowbell melody
 
 #### Variante 04
 
-[➜ 07_04 - No Longer a Doll (Drift / Cyberpunk Phonk)](https://suno.com/s/76Tk8IdCp4dFHYC5)
+[➜ No Longer a Doll (Drift / Cyberpunk Phonk · Alt 4)](https://suno.com/s/76Tk8IdCp4dFHYC5)
 *(leider mit kleinem Textfehler bei „looking for the plug“ und „flowing into me“)*
 
 ````text

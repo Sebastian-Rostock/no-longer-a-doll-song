@@ -11,7 +11,7 @@ Nahbar, verletzlich, melancholisch und ungeschminkt. Inspiriert vom *Once Human*
 
 #### Variante 01
 
-[➜ 19 - No Longer a Doll (Indie Bedroom-Pop)](https://suno.com)
+[➜ No Longer a Doll (Indie Bedroom-Pop)](https://suno.com)
 
 19a kl tf, melo wirr
 19b ok
@@ -23,7 +23,7 @@ Intimate indie bedroom-pop, warm clean electric guitar with soft chorus and tape
 
 #### Variante 02
 
-[➜ 19_02 - No Longer a Doll (Indie Bedroom-Pop)](https://suno.com)
+[➜ No Longer a Doll (Indie Bedroom-Pop · Alt 2)](https://suno.com)
 
 ````text
 Melancholic indie pop, dreamy nostalgic guitar arpeggios, soft brushed snare and warm upright bass, late-night radio static ambience; tender female vocals in a warm mid-range, hushed intimacy with slight vocal crack on emotional lines, bittersweet uplifting chorus, 98 BPM, E major
