@@ -27,6 +27,24 @@ Dabei nutzte ich Google Gemini als Sparringspartner für Musiktheorie, Reim-Fein
 
 ---
 
+## Vom Textadventure zur Regie: Was dieses Projekt über Handwerk und Psychologie gezeigt hat
+
+Wer programmieren gelernt hat, kennt die Verschiebung von der mühsam gestanzten Lochkarte hin zu Hochsprachen wie Python, in denen wenige Zeilen ganze Systeme bewegen. Niemand trauert dem Stanzen nach, weil erst durch das bessere Werkzeug Platz für größere Ideen entstand. Mit KI-Tools erleben wir gerade denselben Schritt beim Schreiben und Musikmachen: Vieles vom mechanischen Handwerk wird abgenommen, und die eigentliche Arbeit verlagert sich eine Etage höher – **in die Regie**.
+
+Für mich fühlte sich das anfangs an wie ein klassisches Textadventure. Es begann ganz leicht: Ich hatte drei Viertel eines Reimpaars im Kopf, wusste genau, welche Verführung darin stecken sollte, und suchte im offenen Dialog mit der KI nach diesem einen fehlenden Wort, das am Ende noch einmal richtig zuschlägt.
+
+Aus diesem kleinen Reim-Rätsel wurde eine monatelange Abenteuerreise durch die Psychologie – auf drei Ebenen gleichzeitig:
+
+* **Im Songtext** musste ich selbst in die Rolle des Succubus schlüpfen, um den Hörer Zeile für Zeile zu umgarnen und zwischen den Ebenen zu halten.
+* **In den Storys** habe ich mich komplett in den Leser versetzt: Wann verrate ich zu viel? Wann schicke ich ihn auf eine falsche Fährte, damit er die Wahrheit selbst entdeckt und durch eine echte emotionale Achterbahn geht?
+* **Im Dialog mit der KI** habe ich gemerkt, dass der Ton die Musik macht: Lade ich mein Gegenüber auf Augenhöhe und per „Du“ zum gemeinsamen Tüfteln ein, statt es mit kalten Befehlen zu quälen, liefert das Modell plötzlich Nuancen, auf die ich allein nie gekommen wäre. *(Meine Erkenntnisse und Experimente zu neutralen, einladenden und abwertenden Prompts habe ich in einem eigenen [➜ Erfahrungsbericht zur KI-Psychologie](experiments/ai_psychology.md) festgehalten).*
+
+Ohne klassischen Schreib-Lehrgang im Rücken habe ich dabei viele Handwerkszeuge des Geschichtenerzählens für mich ganz neu entdeckt – nicht aus einem Lehrbuch, sondern aus der praktischen Notwendigkeit des Textadventures heraus. Je tiefer die Handlung wurde, desto klarer wurde mir als Entwickler, dass auch eine fiktive Welt eine saubere Architektur braucht: eine feste **Kanon-Checkliste** als *Single Source of Truth*, damit Perspektiven, Technik-Metaphern und emotionale Fährten über mehrere Ebenen hinweg widerspruchsfrei ineinandergreifen.
+
+Am Ende war die Geschichte so dicht, dass sogar die Frage nach dem „Danach“ schon den Keim für ein nächstes Kapitel gelegt hat – bis hin zu dem Punkt, an dem ich mich plötzlich selbst als Teil meiner eigenen Lore wiederfand. Die KI hat dabei kein Instrument ersetzt und mir das Denken nicht abgenommen. Sie war das Werkzeug, mit dem aus einer nächtlichen Spielerei ein ganzes Universum werden konnte.
+
+---
+
 ## Das Projekt entdecken (NSFW)
 
 Mit dem Klick auf die folgenden Links bestätigst du, dass du alt genug für diese Inhalte bist.  
@@ -47,28 +65,10 @@ Mit dem Klick auf die folgenden Links bestätigst du, dass du alt genug für die
 ### 3. Die Musik & Cover-Art
 *Dieselben 60 Zeilen – umgesetzt in zahlreichen Tracks über verschiedenste Genres hinweg:*
 * [➜ Suno: **Story-Album**](https://suno.com/album/4df93d82-9d74-411c-ad86-34303e5e222d) – *Eine kuratierte Auswahl, welche die Handlung chronologisch erzählt.*
-* [➜ Suno: **Komplett-Mix**](https://suno.com/album/2d41deeb-6bb0-40eb-b423-e866effcd27b) – *Alle Tracks, nach Stimmung und Tempo sortiert für fließende Übergänge.*
+* [➜ Suno: **Komplett-Mix**](https://suno.com/album/2d41deeb-6bb0-40eb-b423-e866effcd27b) – *Alle Tracks.*
 * [➜ Musikrichtungen & Cover-Art](styles/styles.md) – *Alle Style-Prompts, Tracks und Cover-Designs im Detail.*
 * [➜ Album-Cover & Prompts](styles/album.md) – *Die Albumcover für Suno inklusive der Image-Prompts.*
 * [➜ Titelbilder & Banner-Prompts](styles/preview.md) – *Alternative Preview-Banner inklusive der verwendeten Prompts.*
-
----
-
-## Vom Textadventure zur Regie: Was dieses Projekt über Handwerk und Psychologie gezeigt hat
-
-Wer programmieren gelernt hat, kennt die Verschiebung von der mühsam gestanzten Lochkarte hin zu Hochsprachen wie Python, in denen wenige Zeilen ganze Systeme bewegen. Niemand trauert dem Stanzen nach, weil erst durch das bessere Werkzeug Platz für größere Ideen entstand. Mit KI-Tools erleben wir gerade denselben Schritt beim Schreiben und Musikmachen: Vieles vom mechanischen Handwerk wird abgenommen, und die eigentliche Arbeit verlagert sich eine Etage höher – **in die Regie**.
-
-Für mich fühlte sich das anfangs an wie ein klassisches Textadventure. Es begann ganz leicht: Ich hatte drei Viertel eines Reimpaars im Kopf, wusste genau, welche Verführung darin stecken sollte, und suchte im offenen Dialog mit der KI nach diesem einen fehlenden Wort, das am Ende noch einmal richtig zuschlägt.
-
-Aus diesem kleinen Reim-Rätsel wurde eine monatelange Abenteuerreise durch die Psychologie – auf drei Ebenen gleichzeitig:
-
-* **Im Songtext** musste ich selbst in die Rolle des Succubus schlüpfen, um den Hörer Zeile für Zeile zu umgarnen und zwischen den Ebenen zu halten.
-* **In den Storys** habe ich mich komplett in den Leser versetzt: Wann verrate ich zu viel? Wann schicke ich ihn auf eine falsche Fährte, damit er die Wahrheit selbst entdeckt und durch eine echte emotionale Achterbahn geht?
-* **Im Dialog mit der KI** habe ich gemerkt, dass der Ton die Musik macht: Lade ich mein Gegenüber auf Augenhöhe und per „Du“ zum gemeinsamen Tüfteln ein, statt es mit kalten Befehlen zu quälen, liefert das Modell plötzlich Nuancen, auf die ich allein nie gekommen wäre. *(Meine Erkenntnisse und Experimente zu neutralen, einladenden und abwertenden Prompts habe ich in einem eigenen [➜ Erfahrungsbericht zur KI-Psychologie](experiments/ai_psychology.md) festgehalten).*
-
-Ohne klassischen Schreib-Lehrgang im Rücken habe ich dabei viele Handwerkszeuge des Geschichtenerzählens für mich ganz neu entdeckt – nicht aus einem Lehrbuch, sondern aus der praktischen Notwendigkeit des Textadventures heraus. Je tiefer die Handlung wurde, desto klarer wurde mir als Entwickler, dass auch eine fiktive Welt eine saubere Architektur braucht: eine feste **Kanon-Checkliste** als *Single Source of Truth*, damit Perspektiven, Technik-Metaphern und emotionale Fährten über mehrere Ebenen hinweg widerspruchsfrei ineinandergreifen.
-
-Am Ende war die Geschichte so dicht, dass sogar die Frage nach dem „Danach“ schon den Keim für ein nächstes Kapitel gelegt hat – bis hin zu dem Punkt, an dem ich mich plötzlich selbst als Teil meiner eigenen Lore wiederfand. Die KI hat dabei kein Instrument ersetzt und mir das Denken nicht abgenommen. Sie war das Werkzeug, mit dem aus einer nächtlichen Spielerei ein ganzes Universum werden konnte.
 
 ---
 
