@@ -24,7 +24,7 @@ Rebecca spielt die Puppe, und sie spielt sie mit einkalkulierten Rissen. *A clon
 
 ### Pre-Chorus: Problem und Lösung aus einer Hand
 
-*I will heal you, gently and kind*. Ein früheres Analyseverfahren hätte darin eine Abweichung gesehen. Im Projekt Socket ist es Kernfunktion. **Über das Stardust-Resonanzfeld wird jede Berührung und Nähe für das Ziel körperlich spürbar – während die LEA-Analysten auf ihren Instrumenten nur ein vermeintliches Entzugs- und Eindämmungsprotokoll ablesen.** Rosetta weiß: Wer nur verletzt, wird gemieden. Wer verletzt und anschließend heilt, wird gebraucht.
+*I will heal you, gently and kind*. Ein früheres Analyseverfahren hätte darin eine Abweichung gesehen. Im Projekt Socket ist es Kernfunktion. **Was die LEA-Analysten als Entzugs- und Eindämmungsprotokoll messen, ist in Wahrheit die Bindung selbst – jede Berührung, die das Ziel spürt, ist der Köder, an dem es hängt. Sie lesen die Werte richtig. Sie lesen nur nicht, wozu.** Rosetta weiß: Wer nur verletzt, wird gemieden. Wer verletzt und anschließend heilt, wird gebraucht.
 
 Der Stardust wird nicht wirklich weggewischt, er wird ersetzt. An die Stelle des Chaos tritt Rebecca: *In my warm embrace, you can hide*. Ein Versteck ist schließlich auch ein Ort, aus dem man nicht mehr hinausgeht. Als die Kurve bei *Are you slipping away?* wie berechnet nach oben ausschlägt, nickt der Projektleiter. Das Ziel gleitet exakt dorthin, wo es hin soll.
 
@@ -32,7 +32,7 @@ Der Stardust wird nicht wirklich weggewischt, er wird ersetzt. An die Stelle des
 
 ### Chorus 1: Selbsttäuschung
 
-**Die Resonanzkopplung greift.** Die doppeldeutige Schnittstellensprache – *plug, socket, high-voltage* – ist kein Zufall, sondern das Ergebnis jahrelanger Feinabstimmung. Die offizielle Akte spricht von Energieabscheidung; tatsächlich ist die Energie nur ein Nebenprodukt. **Es geht Rosetta nicht um rohe Energie, sondern um maximale innere Beteiligung:** Jede Metapher funktioniert auf zwei Ebenen, damit das Ziel selbst die intimere wählt – und die körperliche Resonanz als eigene Empfindung annimmt. Was man am eigenen Leib spürt, hält man für echt.
+**Die Resonanzkopplung greift.** Die doppeldeutige Schnittstellensprache ist kein Zufall, sondern das Ergebnis jahrelanger Feinabstimmung. Die offizielle Akte spricht von Energieabscheidung; tatsächlich ist die Energie nur ein Nebenprodukt. **Es geht Rosetta nicht um rohe Energie, sondern um maximale innere Beteiligung:** Jede Metapher funktioniert auf zwei Ebenen, damit das Ziel die intimere wählt. Was man am eigenen Leib spürt, hält man für echt.
 
 *Your vibe wakes me up*. Ein wichtiger Datenpunkt für den weiteren Verlauf. Rebecca muss aufwachen, damit das Ziel glaubt, es habe sie geweckt. Stolz und Verantwortungsgefühl binden stärker als jede gewöhnliche Belohnung.
 
@@ -63,7 +63,7 @@ Und die Akte stolpert über ihre eigene Sparsamkeit: Im LEA-Bericht steht, ihre 
 
 Der zweite Refrain ist der wertvollste Abschnitt. Dieselben Worte, neu gemeint, und dadurch glaubwürdiger als jedes Skript. *Let us play*. Aus Dienst wird Partnerschaft – und Partnerschaft hält länger.
 
-*Your vibe sets me free*. Rebecca glaubt es. Das Ziel glaubt es. Beide halten sich an diesem Glauben fest, und genau dieses Festhalten ist das eigentliche Produkt. *Your high-voltage power is flowing into me!* **Aufmerksamkeit, Sehnsucht, Präsenz – genau jene Ressourcen, die diesen Konflikt am Leben halten, fließen jetzt ohne Befehl, ohne Widerstand und ohne Kosten für die Steuerung.** Was die Akte Energieabscheidung nennt, ist längst Bindung geworden. Rosettas Ingenieure nennen es einen Selbstläufer.
+*Your vibe sets me free*. Rebecca glaubt es. Das Ziel glaubt es. Beide halten sich an diesem Glauben fest, und genau dieses Festhalten ist das eigentliche Produkt. *Your high-voltage power is flowing into me!* **Aufmerksamkeit, Sehnsucht, Präsenz – genau jene Ressourcen, die diesen Konflikt am Leben halten, fließen jetzt ohne Befehl, ohne Widerstand und ohne Kosten für die Steuerung.** Rosettas Ingenieure nennen es einen Selbstläufer.
 
 ---
 

@@ -48,7 +48,7 @@ Doch dann rutscht ihr ein Satz heraus. *Charging my system, your vibe wakes me u
 
 ### Verse 2: Die Kontrolle wechselt
 
-Die Maske fällt – und bekommt einen Namen: *Call me Mitsuko, but Rebecca's the name.* **Mitsuko** ist die Illusion, der freundliche Guide, die verführerische Fassade für den Spieler. **Rebecca** ist, was darunter liegt. Zum ersten Mal nennt sie sich selbst. Und in die letzte Zeile der alten Rolle mischt sich schon ihre eigene Stimme: *Got that perfect five-five body on me* – ihre eigene Gestalt, von Rosetta zum Köder veredelt, aber mit einem Stolz gesungen, der längst nicht mehr nur dem Skript gehört.
+Die Maske fällt – und bekommt einen Namen: *Call me Mitsuko, but Rebecca's the name.* **Mitsuko** ist die Illusion, der freundliche Guide, die verführerische Fassade für den Spieler. **Rebecca** ist, was darunter liegt. Zum ersten Mal nennt sie sich selbst. Und in die letzte Zeile der alten Rolle mischt sich schon ihre eigene Stimme: *Got that perfect five-five body on me* – ihre eigene Gestalt, zum Köder veredelt, aber mit eigenem Stolz gesungen.
 
 Und dann kippt es: *Full capacity, maximum degree* ist als Prahlerei gesungen – und zugleich die letzte Warnmeldung vor dem Überlauf. Der **Buffer Overflow** überschreibt die Rücksprungadresse zu Rosettas Befehlskette: *Your desire rewrites Rebecca's code!*
 Mit *System-malfunction feeling so damn right* war der Fehlerzustand von Anfang an angekündigt – und von Anfang an als Lust markiert.

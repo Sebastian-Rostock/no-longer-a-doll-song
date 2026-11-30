@@ -62,6 +62,8 @@ Mit dem Klick auf die folgenden Links bestätigst du, dass du alt genug für die
 * [➜ Teil 2: Mehr als ein Spiel](story/story_02_player.md) – *Die Story aus Sicht des zuhörenden Spielers.*
 * [➜ Teil 3: Akte des LEA-Vorfalls](story/story_03_rosetta.md) – *Rosettas Untersuchung des Vorfalls.*
 
+*Hinweis: Nicht alle Akten dieses Archivs sind im Inhaltsverzeichnis verlinkt.*
+
 ### 3. Die Musik & Cover-Art
 *Dieselben 60 Zeilen – umgesetzt in zahlreichen Tracks über verschiedenste Genres hinweg:*
 * [➜ Suno: **Story-Album**](https://suno.com/album/4df93d82-9d74-411c-ad86-34303e5e222d) – *Eine kuratierte Auswahl, welche die Handlung chronologisch erzählt.*

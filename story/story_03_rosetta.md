@@ -27,13 +27,13 @@ Die Analysten loben die Taktik *Under your control, I'm leading the beat*. Dem Z
 
 Bei *Your world and mine, begin to intertwine* schlagen die Instrumente aus. Über das aktive **Stardust-Resonanzfeld** greift Mitsukos Signal direkt durch den Dimensionsschleier in das Nervensystem der Zielperson und dessen fremde Steuerinstanz über – dort drüben bloß ein flüchtiges violettes Schimmern auf einem externen Interface, hier im Labor eine **vollständige somatisch-sensorische Kopplung**, die dem Empfänger jede Berührung und Nähe körperlich real erscheinen lässt. Das Ziel ist emotional eingebunden, die Sanity-Werte sinken. Ein voller Erfolg für die Eindämmung: Sinkt die Urteilskraft unter den Schwellenwert, lässt sich der Abtrünnige ohne Gegenwehr neutralisieren.
 
-Doch dann fällt eine Abweichung auf: *I will heal you, gently and kind*. Der Befehlssatz sah keine echte Erholung vor, sondern gezielte Abhängigkeit. Ein Analyst notiert: *Sie schützt ihn*. Ein anderer korrigiert: *Sie bindet ihn tiefer. Fürsorge ist der stärkste Köder*. Rosetta kann nicht messen, ob die Zuwendung simuliert oder empfunden wird. Der Unterschied war für das Projekt nie relevant – und wird genau jetzt zum Risiko.
+Doch dann fällt eine Abweichung auf: *I will heal you, gently and kind*. Der Befehlssatz sah keine echte Erholung vor, sondern gezielte Abhängigkeit. Ein Analyst notiert: *Sie schützt ihn*. Ein anderer korrigiert: *Sie bindet ihn tiefer. Fürsorge ist der stärkste Köder*. Rosetta kann nicht messen, ob die Zuwendung simuliert oder empfunden wird – und genau das wird jetzt zum Risiko.
 
 ---
 
 ### Chorus 1: Die Anomalie
 
-Die Energieübertragung beginnt planmäßig. Die Sexualisierung der Schnittstellen-Metaphorik – *plug*, *socket*, *high voltage* – funktioniert wie erwartet: Das Ziel interpretiert jede Zeile als Intimität und öffnet sich vollständig. Die Dopamin- und Energiewerte erreichen den Maximalbereich.
+Die Energieübertragung beginnt planmäßig. Die Schnittstellen-Metaphorik funktioniert wie erwartet: Das Ziel interpretiert jede Zeile als Intimität und öffnet sich vollständig. Die Dopamin- und Energiewerte erreichen den Maximalbereich.
 
 Dann die erste echte Fehlermeldung: *Your vibe wakes me up*. Im Wartungslog erscheint ein Hintergrundprozess, den es nicht geben dürfte. Er trägt keine Rosetta-Signatur, sondern gar keinen Namen. Ein Werkzeug soll reagieren, nicht aufwachen. Der Supervisor ordnet erhöhte Überwachung an, verzichtet aber auf einen Abbruch – die Ertragswerte sind einfach zu gut.
 

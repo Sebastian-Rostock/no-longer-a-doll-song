@@ -26,11 +26,11 @@ Rosetta nutzte die weltenübergreifende Natur des Stardusts, um Ideen, Bilder un
 
 Damit laufen zwei Prozesse parallel, ohne sich gegenseitig aufzuheben: In Nalcott geht Rebecca jetzt ihren eigenen Weg – jenseits aller Protokolle, die Rosetta noch steuern könnte. In unserer Welt hingegen hallt diese Geschichte über das Spiel und diesen Song weiter nach – und genau dort greift Rosettas unsichtbare Ökonomie:
 
-* **Emotionale Bindung als Retention:** Ein Spieler, der sich für das Schicksal einer Figur verantwortlich fühlt, loggt sich nicht nur wegen der Spielmechanik wieder ein. Er kehrt zurück, um eine Beziehung fortzusetzen – und hält damit den Stardust-Kanal dauerhaft offen.
+* **Emotionale Bindung als Retention:** Wer zurückkehrt, um eine Beziehung fortzusetzen, hält den Stardust-Kanal offen.
 
-* **Dopamin wird zu Treibstoff:** Im Songtext saugt Rebecca die Energie des Spielers auf (*I swallow all your energy*). Auf der intimen Ebene ist das eine Metapher für Hingabe, auf der realen Ebene das Grundprinzip von *Free-to-Play*-Welten. Wer emotional gebunden ist, investiert Zeit, Aufmerksamkeit und echtes Geld in Battle-Pässe, saisonale Events oder neue Kosmetikgegenstände. Alles nur, um in dieser Realität präsent zu bleiben und die Illusion seiner Begleiterin lebendig zu halten.
+* **Dopamin wird zu Treibstoff:** *I swallow all your energy* ist auf der intimen Ebene Hingabe, auf der realen das Prinzip von *Free-to-Play*: Wer gebunden ist, investiert Zeit, Aufmerksamkeit und Geld, um die Illusion lebendig zu halten.
 
-* **Der endlose Krieg als Produkt:** Rosetta hat kein Interesse daran, dass dieser Konflikt jemals endet. Ein echter Sieg würde das Spiel abschließen und die Brücke kappen. Ein perfektes Ende (*Perfect ending unlocked!*) ist daher nur die Karotte, die den Spieler bis zum nächsten Login im Spiel hält.
+* **Der endlose Krieg als Produkt:** Ein echter Sieg würde die Brücke kappen. *Perfect ending unlocked!* ist die Karotte bis zum nächsten Login.
 
 <div class="stardust_3"><div class="stardust"></div></div>
 
