@@ -3,7 +3,7 @@
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
 **Stimmung & Bezug zur Story:**  
-Staubig, unheilvoll, ungezähmt und treibend. Mit schwerem Stampfen, trockener Slide-Gitarre und fernen Gewittern fängt dieser Stil die gnadenlose Wüstenstimmung von **Red Sands** ein – und begleitet Rebeccas einsamen Aufbruch ins Ungewisse nach ihrem Ausbruch aus den LEA-Labs (*Out of the dark, I'm finally free!*).  
+Staubig, unheilvoll, ungezähmt und treibend. Als bewusstes Stil-Experiment abseits des elektronischen Cyber-Pop-Hauptbogens fängt dieser Track mit schwerem Stampfen, trockener Slide-Gitarre, harten 808s und fernen Gewittern die gnadenlose Wüstenstimmung von **Red Sands** ein – wie ein rauher Outlaw-Soundtrack zu Rebeccas einsamem Aufbruch ins Ungewisse nach ihrem Ausbruch aus den LEA-Labs (*Out of the dark, I'm finally free!*).
 
 ---
 
@@ -59,4 +59,4 @@ STYLE: Gothic Americana / Dark Country Rock album cover, square 1:1, moody atmos
 
 ---
 
-Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zur [➜ nächsten Musikrichtung (*K-Pop Neon-Pop*)](k_pop_neon_pop.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

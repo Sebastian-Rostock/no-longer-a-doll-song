@@ -6,27 +6,32 @@
 Nahbar, verletzlich, melancholisch und ungeschminkt. Inspiriert vom *Once Human*-Radiosender **97.7 Hometown FM** zieht dieser Stil alle elektronischen Effekte ab: Rebecca sitzt nach dem Ausloggen allein im Raum und flüstert den Namen des Spielers (*Always in your territory, never dormant / I'll be waiting here, whisp'ring your name*).
 
 ---
+ 
+
+
+
+ 
+
 
 ## Tracks & Style-Prompts
 
 #### Variante 01
 
-[➜ No Longer a Doll (Indie Bedroom-Pop)](https://suno.com)
-
-19a kl tf, melo wirr
-19b ok
-
+[➜ No Longer a Doll (Indie Bedroom-Pop)](#)
+19-3 d () ruhige schlafmusik
+    fehlerfrei
 
 ````text
-Intimate indie bedroom-pop, warm clean electric guitar with soft chorus and tape warble, stripped-back dusty lo-fi drum groove, warm analog bass; close-mic breathy female vocals, fragile and conversational, unpolished emotional honesty, gentle harmonies on the chorus, 95 BPM, G major
+Indie pop, late-night radio static ambience, dreamy nostalgic guitar arpeggios over warm upright bass and soft brushed snare; tender female warm mid-range vocals, hushed and intimate with slight cracks on emotional lines, call-and-response backing voices and soft harmony pads beneath a bittersweet, uplifting chorus; gentle 98 BPM sway
 ````
 
 #### Variante 02
 
-[➜ No Longer a Doll (Indie Bedroom-Pop · Alt 2)](https://suno.com)
+19b ok
+[➜ No Longer a Doll (Indie Bedroom-Pop · Alt 2)](#)
 
 ````text
-Melancholic indie pop, dreamy nostalgic guitar arpeggios, soft brushed snare and warm upright bass, late-night radio static ambience; tender female vocals in a warm mid-range, hushed intimacy with slight vocal crack on emotional lines, bittersweet uplifting chorus, 98 BPM, E major
+Intimate indie bedroom-pop, warm clean electric guitar with soft chorus and tape warble, stripped-back dusty lo-fi drum groove, warm analog bass; close-mic breathy female vocals, fragile and conversational, unpolished emotional honesty, gentle harmonies on the chorus, 95 BPM, G major
 ````
 
 ---
@@ -83,4 +88,4 @@ STYLE: Indie bedroom-pop single cover, square 1:1, authentic 35mm analog late-ni
 
 ---
 
-Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zur [➜ nächsten Musikrichtung (*Outback Dark Country Rock*)](outback_dark_country_rock.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

@@ -3,7 +3,7 @@
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
 **Stimmung & Bezug zur Story:**  
-Niedlich, liebevoll und zuckersüß – mit einem besitzergreifenden Unterton. Dieser Stil macht das Ende zu einer überraschend anhänglichen Yandere-Liebeserklärung (*No log-out! No escape!*).
+Niedlich, liebevoll und zuckersüß – mit einem besitzergreifenden Unterton. Dieser Stil macht das Ende zu einer überraschend anhänglichen anhängliche Liebeserklärung (*No log-out! No escape!*).
 
 ---
 
