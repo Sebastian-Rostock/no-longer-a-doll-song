@@ -178,4 +178,4 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 
 ---
 
-Hier geht es weiter zum [➜ Songtext als Prompt](lyrics_prompt.md), zur [➜ Story von Rebecca](../story/story_rebecca.md), zurück zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](lyrics_prompt.md), zur [➜ Rebeccas Erwachen](../story/story_01_rebecca.md), zurück zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).

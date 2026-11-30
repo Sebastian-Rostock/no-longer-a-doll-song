@@ -2,7 +2,7 @@
 
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
-**Perspektive:** Der gesamte Fan-Song zu *Once Human* wird ausschließlich von Rebecca gesungen. Sie richtet ihre doppeldeutigen Worte direkt an den (männlichen) Spieler.
+**Perspektive:** Der gesamte Fan-Song zu *Once Human* wird ausschließlich von Rebecca gesungen. Sie richtet ihre doppeldeutigen Worte direkt an den männlichen Spieler.
 
 **Lyrics Prompt:** Die Wörter `LEA`, `forgot` und `deviant` wurden leicht umgeschrieben, damit sie besser gesungen werden.
 
@@ -95,4 +95,4 @@
 
 ---
 
-Hier geht es weiter zur [➜ Story von Rebecca](../story/story_rebecca.md), zurück zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zur [➜ Rebeccas Erwachen](../story/story_01_rebecca.md), zurück zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).

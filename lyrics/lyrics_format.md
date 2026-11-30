@@ -87,4 +87,4 @@ GG! (GG!)
 
 ---
 
-Hier geht es weiter zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext als Prompt](lyrics_prompt.md), zur [➜ Story von Rebecca](../story/story_rebecca.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext mit Interpretation](lyrics_meaning.md), zum [➜ Songtext als Prompt](lyrics_prompt.md), zur [➜ Rebeccas Erwachen](../story/story_01_rebecca.md) oder zurück zum [➜ Hauptdokument](../README.md).
