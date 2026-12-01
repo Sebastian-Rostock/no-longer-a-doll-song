@@ -34,7 +34,7 @@ Die folgende Übersicht sortiert die Musikrichtungen nach dem dramaturgischen Ve
 |[![](thumbs/pop_synth_orchestral.webp)](covers/pop_synth_orchestral_1.webp)|**[➜ 15 · Pop / Synth-Orchestral](pop_synth_orchestral.md)** – *hoffnungsvoll, euphorisch, befreiend*<br>[➜ Top-Track auf Suno](https://suno.com)<br>Strahlende Violinen und warme Synths betonen die Heilung und das Aufsteigen aus der Dunkelheit (*Out of the dark...*).|
 |[![](thumbs/epic_hybrid_orchestral.webp)](covers/epic_hybrid_orchestral_1.webp)|**[➜ 16 · Epic Hybrid Orchestral](epic_hybrid_orchestral.md)** – *triumphierend, heroisch, gewaltig*<br>[➜ Top-Track auf Suno](https://suno.com)<br>Macht die finale Verschmelzung mit Hörnern und Chor zu einem großen Kino-Finale.|
 |[![](thumbs/epic_orchestral_dnb.webp)](covers/epic_orchestral_dnb_1.webp)|**[➜ 17 · Epic Orchestral DnB ★](epic_orchestral_dnb.md)** – *rasend, siegreich, adrenalingeladen*<br>[➜ Top-Track auf Suno](https://suno.com)<br>Der ultimative 170-BPM-Endspurt des Songs: volle Energie, Befreiung und Triumph.|
-|[![](thumbs/indie_bedroom_pop.webp)](covers/indie_bedroom_pop_1.webp)|**[✖ 18 · Indie Bedroom-Pop](#)** – *nahbar, verletzlich, leise*<br>[✖ Top-Track auf Suno](#)<br>Der ruhige Epilog nach dem Sturm: Ohne elektronische Effekte bleibt Rebecca nach dem Ausloggen still im Raum zurück (*whisp'ring your name*).|
+|[![](thumbs/indie_bedroom_pop.webp)](covers/indie_bedroom_pop_1.webp)|**[➜ 18 · Indie Bedroom-Pop](indie_bedroom_pop.md)** – *nahbar, verletzlich, leise*<br>[➜ Top-Track auf Suno](https://suno.com/s/YPYTeb3PwtZOk1UI)<br>Der ruhige Epilog nach dem Sturm: Ohne elektronische Effekte bleibt Rebecca nach dem Ausloggen still im Raum zurück (*whisp'ring your name*).|
 
 ---
 
