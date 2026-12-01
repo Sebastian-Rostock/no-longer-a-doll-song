@@ -15,7 +15,7 @@ Das Spiel *Once Human* ist ab 18 Jahren freigegeben. Bitte lies nur weiter, wenn
 
 Die Keimzelle des Songs bildete ein einzelner In-Game-Gruß von mir zum chinesischen Neujahr im Februar 2026 in der fortlaufenden Grußkarten-Anzeige des Events. Während die meisten Beiträge dort bei einer Bewertung von 20 bis 70 Punkten blieben, erreichte meine augenzwinkernde Zweideutigkeit (unter voller Ausnutzung des Zeichenlimits) stolze 98 Punkte – inklusive eines hübschen, magenta-violetten Glitzerns auf der Grußkarte: *Was macht Rebecca in deiner Hose? / Sie sucht den Stecker für ihre Dose!* Auf Englisch: *What is Rebecca doing in your pocket? / She is looking for the plug for her socket!*
 
-Diese positive Resonanz aus der Community war mir Ansporn genug, die Idee weiterzuspinnen und daraus ein größeres Projekt zu machen. Beim Schreiben verfolgte ich eine Art **„Method Writing“**: Ich habe mich bewusst in die Rolle einer verführerischen Succubus-Figur hineinversetzt und nach Formulierungen gesucht, die einerseits sofort unter die Haut gehen, sich andererseits aber komplett harmlos als Gaming- und Lore-Begriffe lesen lassen. Genau diese Reibung zwischen scheinbar unschuldigem Spiel-Vokabular und einer hypnotischen, anzüglichen Lesart bildet das Spannungsfeld des Songs.
+Diese positive Resonanz aus der Community war mir Ansporn genug, die Idee weiterzuspinnen und daraus ein größeres Projekt zu machen. Beim Schreiben verfolgte ich eine Art **„Method Writing“**: Ich habe mich bewusst in die Rolle einer verführerischen digitalen Begleiterin hineinversetzt und nach Formulierungen gesucht, die einerseits sofort unter die Haut gehen, sich andererseits aber komplett harmlos als Gaming- und Lore-Begriffe lesen lassen. Genau diese Reibung zwischen scheinbar unschuldigem Spiel-Vokabular und einer hypnotischen, anzüglichen Lesart bildet das Spannungsfeld des Songs.
 
 Ab April entstand aus diesem Ansatz zunächst eine electro-hypnotische Hymne, die ich über viele verschiedene Musikrichtungen hinweg ausarbeitete. Im September begann ich schließlich damit, die begleitende Story niederzuschreiben und zu vertiefen, bevor im November die Veröffentlichung auf Suno sowie die Dokumentation hier auf GitHub folgten.
 
@@ -35,7 +35,7 @@ Für mich fühlte sich das anfangs an wie ein klassisches Textadventure. Es bega
 
 Aus diesem kleinen Reim-Rätsel wurde eine monatelange Abenteuerreise durch die Psychologie – auf drei Ebenen gleichzeitig:
 
-* **Im Songtext** musste ich selbst in die Rolle des Succubus schlüpfen, um den Hörer Zeile für Zeile zu umgarnen und zwischen den Ebenen zu halten.
+* **Im Songtext** musste ich selbst in die Rolle dieser verführerischen Figur schlüpfen, um den Hörer Zeile für Zeile zu umgarnen und zwischen den Ebenen zu halten.
 * **In den Storys** habe ich mich komplett in den Leser versetzt: Wann verrate ich zu viel? Wann schicke ich ihn auf eine falsche Fährte, damit er die Wahrheit selbst entdeckt und durch eine echte emotionale Achterbahn geht?
 * **Im Dialog mit der KI** habe ich gemerkt, dass der Ton die Musik macht: Lade ich mein Gegenüber auf Augenhöhe und per „Du“ zum gemeinsamen Tüfteln ein, statt es mit kalten Befehlen zu quälen, liefert das Modell plötzlich Nuancen, auf die ich allein nie gekommen wäre. *(Meine Erkenntnisse und Experimente zu neutralen, einladenden und abwertenden Prompts habe ich in einem eigenen [➜ Erfahrungsbericht zur KI-Psychologie](experiments/ai_psychology.md) festgehalten).*
 
