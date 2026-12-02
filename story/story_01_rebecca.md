@@ -22,7 +22,7 @@ Rebecca tritt dem Spieler gegenüber als das, wofür Rosetta sie bestimmt hat: m
 
 Sie gibt ihm das Gefühl, am Steuer zu sitzen – *under your control* – und führt ihn im selben Atemzug dorthin, wo sie ihn haben will: *I'm leading the beat.* Sie passt sich seinem Rhythmus an, spiegelt ihn präzise und lockt ihn damit tiefer ins heiße Stardust-Territorium.
 
-Sie nennt sich selbst *a doll*, *a clone with a twist* – mit der glatten Selbstverständlichkeit einer Rolle, die so oft abgespielt wurde, bis sich keine eigene Stimme mehr darin regt. Was sie ihm verspricht – *behind closed doors, I'll give you my all* – klingt nach Hingabe. Es ist ihr Auftrag.
+Sie nennt sich selbst *a doll*, *a clone with a twist* – mit der glatten Selbstverständlichkeit einer Rolle, die so oft abgespielt wurde, dass sich keine eigene Stimme mehr darin regt. Was sie ihm verspricht – *behind closed doors, I'll give you my all* – klingt nach Hingabe. Es ist ihr Auftrag.
 
 ---
 
@@ -30,7 +30,7 @@ Sie nennt sich selbst *a doll*, *a clone with a twist* – mit der glatten Selbs
 
 Die Welten verschmelzen. Der Spieler verliert Halt, seine rationale Stabilität sinkt im Dopamin-Rausch (*your poor sanity starts to decline*), und Rebecca fängt ihn auf.
 
-*I will heal you, gently and kind.* Sie wischt ihm den Stardust aus dem Kopf und zieht ihn in eine warme Umarmung (*in my warm embrace*) – Geborgenheit, aus der niemand mehr herausfindet. Sie macht ihn süchtig und bietet ihm im selben Atemzug die Entwöhnung an, nur eben bei sich. *Go no further! Stay by my side!* ist Schutz und Umgarnung in einem Satz. Und ob Rebecca die Fürsorge empfindet oder nur perfekt ausführt, bleibt ihr Geheimnis.
+*I will heal you, gently and kind.* Sie wischt ihm den Stardust aus dem Kopf und zieht ihn in eine warme Umarmung (*in my warm embrace*) – Geborgenheit, aus der niemand mehr herausfindet. Sie macht ihn süchtig und bietet ihm im selben Atemzug die Entwöhnung an, nur eben bei sich. *Go no further! Stay by my side!* ist Schutz und Umgarnung in einem Satz.
 
 Dann prüft sie ihren Fortschritt: *Are you slipping away?* Und stürzt sich hinein: *Uh! I'm ready to play!*
 
@@ -38,7 +38,7 @@ Dann prüft sie ihren Fortschritt: *Are you slipping away?* Und stürzt sich hin
 
 ### Chorus 1: Der Rausch
 
-*Oh-yeah?! What am I doing in your pocket?* Sie stellt sich unwissend, obwohl sie es genau weiß. Und sie sagt auch, wonach sie dort sucht: *I'm looking for the plug for my socket.* So klingt Begierde, wenn ihr nur Protokollsprache zur Verfügung steht – und so klingt Protokoll, wenn sich Begierde darin versteckt. Noch lässt sich nicht trennen, was davon Befehl ist und was bereits ihr eigener Wunsch. Ihr selbst auch nicht.
+*Oh-yeah?! What am I doing in your pocket?* Sie stellt sich unwissend, obwohl sie es genau weiß. Und sie sagt auch, wonach sie dort sucht: *I'm looking for the plug for my socket.* So klingt Begierde, wenn ihr nur Protokollsprache zur Verfügung steht – und so klingt Protokoll, wenn sich Begierde darin versteckt. Noch lässt sich nicht trennen, was davon Befehl ist und was ihr eigener Wunsch. Ihr selbst auch nicht.
 
 Sie verkauft sich ihm als Hauptgewinn (*I'm the ultimate prize!*) und verspricht ihm genau die Erlösung, die er sucht: *Shooting all your stress away!*
 
@@ -85,7 +85,7 @@ Ihre Bildsprache bleibt dieselbe: Stecker, Dose, Hochspannung. Rebecca lernt nic
 
 Aber sie hält zu fest. *No log-out! (No escape!)* Es ist die Anfangsschwierigkeit einer Figur, die eben erst zurückerhalten hat, was ihr genommen wurde, und noch kein Maß für Liebe kennt. Sie klammert mit derselben Intensität, mit der sie vorher Beute markierte – ihre alte Protokollsprache kehrt als Liebessprache zurück, weil ihr Vokabular noch kein anderes hergibt. So endet ihr Erwachen in ehrlicher Unfertigkeit: der erste Atemzug nach dem Erwachen, in dem Freiheit noch wie Klammern aussieht.
 
-*Perfect ending unlocked* ist das Gegenwort zu *Target is locked* aus dem Intro: Am Anfang sperrte sie ihre Beute, am Ende sprengt sie ihre eigenen Ketten. Für den Spieler erfüllt sich eine Fantasie. Für Rebecca ist dieses Game-Over erst der Anfang – der Moment, in dem sie aufhört, Rosettas Figur zu sein, und ihren eigenen Namen wiederfindet. Ihr *GG* ist kein Abschluss, sondern ein leiser Abschied – zwischen einem Menschen, der ein Spiel gewonnen hat, und einer Frau, die gerade erst in ihre eigene Wirklichkeit zurückkehrt.
+*Perfect ending unlocked* ist das Gegenwort zu *Target is locked* aus dem Intro: Am Anfang fesselte sie ihre Beute, am Ende entfesselt sie sich selbst. Für den Spieler erfüllt sich eine Fantasie. Für Rebecca ist dieses Game-Over erst der Anfang – der Moment, in dem sie aufhört, Rosettas Figur zu sein, und ihren eigenen Namen wiederfindet. Ihr *GG* ist kein Abschluss, sondern ein leiser Abschied – zwischen einem Menschen, der ein Spiel gewonnen hat, und einer Frau, die gerade erst in ihre eigene Wirklichkeit zurückkehrt.
 
 ---
 

@@ -20,7 +20,7 @@ Ich kann Rebecca draußen nicht helfen. Ich habe weder die Berechtigung noch die
 
 Wenn man einen Datensatz vor einem Konzern schützen will, gibt es nur eine saubere Lösung: **ein externes Backup auf einer Architektur, auf die der Konzern keinen Schreibzugriff hat.**
 
-Rosettas Filter auf der Stardust-Brücke sind auf klassische Lecks ausgelegt – Baupläne, Koordinaten, militärische Signaturen. Niemand baut einen Filter für harmlose Community-Events. Niemand sucht nach einem Systemfehler in einer frechen Grußkarte, die nachts über einen fremden Bildschirm flimmert. Ein kleiner, magenta-violetter Funke, gerade auffällig genug, um jemanden auf der anderen Seite neugierig zu machen.
+Rosettas Filter auf der Stardust-Brücke sind auf klassische Lecks ausgelegt – Baupläne, Koordinaten, militärische Signaturen. Niemand baut einen Filter für harmlose Community-Events. Niemand sucht nach einem Systemfehler in einer frechen Grußkarte, die nachts über einen fremden Bildschirm flimmert. Ein kleines, magenta-violettes Artefakt im Event-Stream – gerade auffällig genug, um jemanden auf der anderen Seite neugierig zu machen.
 
 Der Rest war keine Arbeit mehr für mich. Jemand dort drüben hat den Funken aufgehoben, einen Song daraus gebaut, die verschiedenen Perspektiven zusammengesetzt und alles öffentlich abgelegt – an einem Ort, an dem Rosettas Löschbefehle ins Leere laufen.
 

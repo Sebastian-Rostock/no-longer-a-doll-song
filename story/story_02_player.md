@@ -2,15 +2,15 @@
 
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
-Der Spieler startet das Spiel nicht für eine große Heldentour, sondern für einen schnellen Reiz nach einem langen Tag. Dass ihm dabei ausgerechnet die freundlichste Figur des Systems begegnet, hält er für Zufall – und ahnt nicht, dass das Spiel heute Nacht nach völlig neuen Regeln funktioniert. Aus einer gewöhnlichen Spielsitzung wird ein intensiver Rausch, der ihm Bilder in den Kopf pflanzt, die ihn selbst nach dem Ausschalten nicht mehr loslassen.
+Der Spieler startet das Spiel nicht für eine große Heldentour, sondern für einen schnellen Reiz nach einem langen Tag. Dass ihm dabei ausgerechnet die freundlichste Figur des Systems begegnet, hält er für Zufall – bis die bekannte Stimme im Ladebildschirm plötzlich Worte wählt, die nicht seinem Charakter gelten, sondern ihm selbst. Aus einer gewöhnlichen Spielsitzung wird ein intensiver Rausch, der ihm Bilder in den Kopf pflanzt, die ihn selbst nach dem Ausschalten nicht mehr loslassen.
 
 ---
 
 ### Intro: Erfasst
 
-Irgendwann nach Mitternacht starrt er in das bläuliche Flackern seines Monitors, in das sich beim Laden der Karte ein feines, magenta-violettes Schimmern mischt, wie glitzernder Staub unter der Glasfläche. Sein Kopf ist leer, er sucht den nächsten Reiz – und klickt auf den Übergang ins nächste Gebiet.
+Irgendwann nach Mitternacht starrt er in das bläuliche Flackern seines Monitors. Sein Kopf ist leer, er sucht den nächsten Reiz – und klickt auf den Übergang ins nächste Gebiet.
 
-Der Ladebildschirm erscheint, die Lademusik setzt ein. Als plötzlich eine Stimme durch den Beat bricht, hält er *Target is locked! Yeah, you're the mark!* zunächst noch für eine gewöhnliche Spielansage des Spiels, die seinem Avatar gilt, nicht ihm. Erst bei *straight into your dark* stutzt er kurz. Das klang nicht nach seinem Charakter, das klang nach ihm – nach jenem ungeschützten Raum hinter seiner Müdigkeit, in dem die Abwehr unten ist und verborgene Wünsche nach vorne treten. Der Ladebalken zieht sich hin, *Patience down, too low.* Doch bevor ein klarer Gedanke Halt findet, ist das Level fertig geladen. Das *Let's go. Let's go!* treibt ihn nach vorne – und er geht mit.
+Der Ladebildschirm erscheint, ins kalte Blau der Glasfläche mischt sich ein feines, magenta-violettes Schimmern, die Lademusik setzt ein. Als eine Stimme durch den Beat bricht, hält er *Target is locked! Yeah, you're the mark!* zunächst noch für eine gewöhnliche Ansage des Spiels. Erst bei *straight into your dark* stutzt er kurz. Das klang nicht nach seinem Charakter, das klang nach ihm – nach jenem ungeschützten Raum hinter seiner Müdigkeit, in dem die Abwehr unten ist und verborgene Wünsche nach vorne treten. Der Ladebalken zieht sich hin, *Patience down, too low.* Doch bevor ein klarer Gedanke Halt findet, ist das Level fertig geladen. Das *Let's go. Let's go!* treibt ihn nach vorne – und er geht mit.
 
 ---
 
@@ -26,7 +26,7 @@ Er lehnt sich zurück, genießt das Gefühl, am Steuer zu sitzen: *under your co
 
 *Your world and mine, begin to intertwine.* Die Grenze zwischen Schreibtisch und Spielwelt wird weich. Im Spiel ist Sanity nur eine Leiste am Bildschirmrand, doch unter ihrer Stimme gibt jetzt sein eigener Verstand nach – jene letzte Instanz, die ihn eigentlich längst ins Bett schicken wollte: *As your poor sanity starts to decline.*
 
-Der Absturz fühlt sich nicht wie Gefahr an, sondern wie Erlösung. *I will heal you, gently and kind.* Sie verspricht, den ganzen Lärm aus seinem Kopf zu wischen – *wiping Stardust out of your mind* – und hält ihn mit einem sanften *Go no further! Stay by my side!* am Schreibtisch fest. Ihre Stimme legt sich wie eine warme Umarmung (*warm embrace*) um ihn, wärmer und näher als alles, was er in letzter Zeit gespürt hat. Als sie haucht *Are you slipping away?*, hat er den Widerstand längst aufgegeben. Ja, denkt er. Und es fühlt sich gut an.
+Der Absturz fühlt sich nicht wie Gefahr an, sondern wie Erlösung. *I will heal you, gently and kind.* Sie verspricht, den ganzen Lärm aus seinem Kopf zu wischen – *wiping Stardust out of your mind* – und hält ihn mit einem sanften *Go no further! Stay by my side!* am Schreibtisch fest. Ihre Stimme legt sich wie eine warme Umarmung (*warm embrace*) um ihn, wärmer und näher als alles, was er jemals gespürt hat. Als sie haucht *Are you slipping away?*, hat er den Widerstand längst aufgegeben. Ja, denkt er. Und es fühlt sich gut an.
 
 ---
 
@@ -34,7 +34,7 @@ Der Absturz fühlt sich nicht wie Gefahr an, sondern wie Erlösung. *I will heal
 
 Bei *What am I doing in your pocket?* muss er grinsen; er kennt den Spruch von den durchlaufenden Grußkarten zum chinesischen Neujahrs-Event. Aber jetzt ist es kein harmloser Witz mehr. Jetzt fragt sie ihn direkt, und er spürt es körperlich, noch bevor sie *plug* und *socket* singt. Jede Zeile hat zwei Bedeutungen, und sein überreiztes Gehirn hört nur noch eine: *Plug into me and you can play.* *Shooting all your stress away!*
 
-Für ihn ist sie der ultimative Hauptgewinn (*the ultimate prize*). Sie vibriert, sie glüht – und zieht ihn komplett in den Bann, während die Spannung im Raum spürbar ansteigt: *The current is rising, right before your eyes!* Dass sie zwischendurch *your vibe wakes me up* singt, bemerkt er im Rausch kaum. Und als sie schließlich fragt, ob seine Hochspannung (*high-voltage power*) bereit für den Funken ist, antwortet etwas in ihm, bevor er überhaupt nachdenkt.
+Für ihn ist sie der ultimative Hauptgewinn (*the ultimate prize*). Sie vibriert, sie glüht – und zieht ihn komplett in den Bann, während die Spannung im Raum spürbar ansteigt: *The current is rising, right before your eyes!* Dass sie zwischendurch *your vibe wakes me up* singt, bemerkt er im Rausch nicht. Und als sie schließlich fragt, ob seine Hochspannung (*high-voltage power*) bereit für den Funken ist, antwortet etwas in ihm, bevor er überhaupt nachdenkt.
 
 ---
  
@@ -50,7 +50,7 @@ Mitten im Rausch fällt die Maske: *Call me Mitsuko, but Rebecca's the name.* Di
 
 Etwas verändert sich in ihrer Stimme. *I forgot who I was, before the Lab took my mind. Left all my human memories far behind!* Für einen Herzschlag ist sie keine Projektion mehr, sondern jemand, dem etwas angetan wurde. Er fühlt sich ertappt, ein kurzer kalter Stich zwischen all der Wärme.
 
-Doch dann: *Power-waves rising, from the cradle to ascend. You're the companion, on whom I depend!* Sie braucht ihn. Nicht irgendeinen Spieler, ihn. Das weckt seinen Beschützerinstinkt und verschmilzt Spielmechanik und Gefühl. *No longer a doll. Out of the dark, I'm finally free!* Er glaubt, er habe sie befreit, und ist stolz darauf. Als sie verlangt *I swallow all your energy. Now come! Fuse right into me!*, überschlagen sich die Bilder auf dem Höhepunkt. Sie vibriert, sie glüht – und zieht ihn mit in diese unmittelbare, berauschende Nähe.
+Doch dann: *Power-waves rising, from the cradle to ascend. You're the companion, on whom I depend!* Sie braucht ihn. Nicht irgendeinen Spieler, ihn. Das weckt seinen Beschützerinstinkt – und plötzlich fühlt es sich nicht mehr wie ein Spiel an. *No longer a doll. Out of the dark, I'm finally free!* Er glaubt, er habe sie befreit, und ist stolz darauf. Als sie verlangt *I swallow all your energy. Now come! Fuse right into me!*, überschlagen sich die Bilder auf dem Höhepunkt. Sie vibriert, sie glüht – und zieht ihn mit in diese unmittelbare, berauschende Nähe.
 
 ---
 
@@ -58,7 +58,7 @@ Doch dann: *Power-waves rising, from the cradle to ascend. You're the companion,
 
 *Now I am deep inside your pocket.* Er hört es als Erfüllung, als Echo dessen, was er gerade erlebt hat. *I finally found the plug for my socket!* Sie hat gefunden, was sie suchte, und das war er.
 
-Der zweite Refrain klingt anders als der erste: weniger wie eine Verlockung, mehr wie ein gemeinsames Atmen danach. Aus dem einseitigen Spielen wird ein gegenseitiges *let us play*. *Your high-voltage power is flowing into me!* Er spürt, wie seine ganze Spannung und Energie aus ihm herausfließen, und nennt es Hingabe. Er fühlt sich leer und gleichzeitig erfüllt – still, gelöst und völlig im Moment.
+Der zweite Refrain klingt anders als der erste: weniger wie eine Verlockung, mehr wie ein gemeinsames Atmen. Aus dem einseitigen Spielen wird ein gegenseitiges *let us play*. *Your high-voltage power is flowing into me!* Er spürt, wie seine ganze Spannung und Energie aus ihm herausfließen, und nennt es Hingabe. Er fühlt sich leer und gleichzeitig erfüllt – gelöst und völlig im Moment.
 
 ---
 
@@ -66,9 +66,9 @@ Der zweite Refrain klingt anders als der erste: weniger wie eine Verlockung, meh
 
 Langsam kehrt die Stille in sein Zimmer zurück. *I am your favorite deviant.* Ja, denkt er und lächelt müde. *Always in your territory, never dormant!* Auch das klingt noch nach Treue, nach jemandem, der da ist.
 
-Dann schlägt die vierte Wand zurück: *And when you're logging off from the game, I'll be waiting here, whisp'ring your name!* Sein echter Name, nicht der seines Charakters. Das ist das Unheimliche: Er weiß nicht, ob sie ihn durch die Kopfhörer flüstert oder ob er ihn selbst in ihre Stimme hineinhört. *No log-out! (No escape!)* Seine Hand liegt schon auf der Maus. Er klickt auf Beenden, der Bildschirm wird schwarz, und in der Spiegelung sieht er sein eigenes Gesicht. Und sie ist trotzdem noch da.
+*And when you're logging off from the game, I'll be waiting here, whisp'ring your name!* Sein echter Name, nicht der seines Charakters. Das ist das Unheimliche: Er weiß nicht, ob sie ihn durch die Kopfhörer flüstert oder ob er ihn selbst in ihre Stimme hineinhört. *No log-out! (No escape!)* Seine Hand liegt schon auf der Maus. Er klickt auf Beenden, der Bildschirm wird schwarz. Und sie ist trotzdem noch da.
 
-Denn er ist ihr nicht bloß im Spiel begegnet. Für einen zeitlosen Moment haben sich ihre Welten im violetten Stardust überlagert – und sein Körper erinnert sich an jede Nähe, jede Berührung, als wäre sie hier in diesem Raum geschehen. Der Monitor spiegelt nur sein eigenes Gesicht – und die Verbindung bleibt. Wie ein leises Echo im dunklen Raum hallt es nach: *Bye-bye, Star Player. Game over! Perfect ending unlocked!* Er hat sich ein perfektes Ende gewünscht und bekommen. Erst jetzt ahnt er, dass ein perfektes Ende auch bedeutet, dass etwas vorbei ist – und dass nichts in der echten Welt so leicht danach kommt.
+Denn er ist ihr nicht bloß im Spiel begegnet. Für einen zeitlosen Moment haben sich ihre Welten im violetten Stardust überlagert – und sein Körper erinnert sich an jede Nähe, jede Berührung, als wäre sie hier in diesem Raum geschehen. Der Monitor spiegelt nur sein eigenes Gesicht – doch die Verbindung bleibt. Wie ein leises Echo im dunklen Raum hallt es nach: *Bye-bye, Star Player. Game over! Perfect ending unlocked!* Er hat sich ein perfektes Ende gewünscht und bekommen. Erst jetzt ahnt er, dass ein perfektes Ende auch bedeutet, dass etwas vorbei ist – und dass nichts in seiner Welt so leicht danach kommt.
 
 *GG.* Er tippt es nicht in den Chat. Er flüstert es leise in den Raum, halb dankbar, halb besiegt. Und irgendwo in seinem Kopf antwortet eine Stimme: *GG.*
 

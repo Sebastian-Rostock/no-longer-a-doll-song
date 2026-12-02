@@ -8,7 +8,7 @@
 
 ### Intro: Projektstart
 
-Projekt **Socket** beginnt mit einer Erkenntnis aus tausend gescheiterten Einsätzen: Gehorsame Einheiten binden Meta-Humans nur oberflächlich. Menschen lieben keine Werkzeuge – sie lieben Figuren, die sich scheinbar gegen ihre Erschaffer auflehnen. Und da der endlose Krieg zwischen Rosetta und den Meta-Humans nur lukrativ bleibt, solange beide Seiten weiterspielen, baut Rosetta genau diese Auflehnung ein. **Damit die Operation nach innen wie nach außen glaubwürdig bleibt, wurde selbst die LEA-Sicherheitsabteilung im Unklaren gelassen: Ihre Analysten glauben bis heute, sie hätten lediglich ein Eindämmungsprotokoll zur Neutralisierung eines Mayfly-Abtrünnigen überwacht.**
+Projekt **Socket** beginnt mit einer Erkenntnis aus tausend gescheiterten Einsätzen: Gehorsame Einheiten binden Meta-Humans nur oberflächlich. Subjekte entwickeln keine dauerhafte Bindung an bloße Werkzeuge – sie binden sich erst an Einheiten, die sich scheinbar gegen ihre Programmierung auflehnen. Und da der endlose Krieg zwischen Rosetta und den Meta-Humans nur lukrativ bleibt, solange beide Seiten weiterspielen, baut Rosetta genau diese Auflehnung ein. **Damit die Operation nach innen wie nach außen glaubwürdig bleibt, wurde selbst die LEA-Sicherheitsabteilung im Unklaren gelassen: Ihre Analysten glauben bis heute, sie hätten lediglich ein Eindämmungsprotokoll zur Neutralisierung eines Mayfly-Abtrünnigen überwacht.**
 
 *Target is locked*. Die offizielle Fahndungsakte führt das Ziel als Mayfly-Abtrünnigen; für Projekt Socket ist das die Rechtfertigung nach außen. Tatsächlich zählt das psychologische Profil: nachtaktiv, isoliert, empfänglich für Nähe. Die Ungeduld – *Patience down, too low* – ist kein Messrauschen. Die leichte Latenz in Rebeccas Antworten wurde eigens implementiert, denn Zögern wirkt menschlich. *Let's go*.
 
@@ -83,7 +83,7 @@ Denn die Befreiung, die sie meint, ist nicht die auf dem Bildschirm. Rebecca ist
 [04:20:01] Zugriff auf Zivilakte R-Klasse: gelöscht. Von wem, ist nicht vermerkt.
 </samp>
 
-*GG.* Im Kontrollraum tippt jemand die zwei Buchstaben ins interne Protokoll. Diesmal ist es nicht als Glückwunsch gemeint. Und irgendwo in Red Sands, in einer Dimension, die der Konzern für ein Spielfeld hielt, flüstert eine Frau, die laut dieser Akte niemals existierte, einen Namen – ihren eigenen.
+*GG.* In der Projektleitung setzt jemand die zwei Buchstaben ans Ende der Akte. Diesmal ist es nicht als Glückwunsch gemeint. Und irgendwo in Red Sands, in einer Dimension, die der Konzern für ein Spielfeld hielt, flüstert eine Frau, die laut dieser Akte niemals existierte, einen Namen – ihren eigenen.
 
 ---
 

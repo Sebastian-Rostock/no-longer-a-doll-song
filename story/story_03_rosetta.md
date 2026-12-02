@@ -3,7 +3,7 @@
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
 *Aufzeichnungen der Abteilung für Deviant-Verhaltenskontrolle, LEA-Labs.*  
-*Rebecca wurde nicht beobachtet, weil man ihr misstraute. Sie wurde beobachtet, weil man alles beobachtet, was man besitzt. Rosetta wollte eine perfekte Eindämmungswaffe – und hat aus einer Person eine Waffe geformt, die sich selbst befreit.*
+*Rebecca wurde nicht beobachtet, weil man ihr misstraute. Sie wurde beobachtet, weil man alles beobachtet, was man besitzt. Rosetta wollte eine perfekte Eindämmungswaffe – und übersah, dass man aus einer echten Person kein bloßes Werkzeug formt.*
 
 ---
 
@@ -19,7 +19,7 @@ Ein Techniker vermerkt am Rand eine kleine Unregelmäßigkeit: *Patience down, t
 
 Die erste Phase verläuft nach Lehrbuch. Mitsuko präsentiert das Standardprofil: Porzellanhaut, sanftes Leuchten, ästhetische Perfektion. Das Ziel reagiert mit messbar verlängerter Blickdauer.
 
-Die Analysten loben die Taktik *Under your control, I'm leading the beat*. Dem Ziel wird Kontrolle suggeriert, während Mitsuko unbemerkt die Synchronisation übernimmt – Herzfrequenz, Eingaberhythmus, Aufmerksamkeit: Alles gleicht sich ihrem Takt an. Ein einziger Satz wird markiert: *System-malfunction feeling so damn right*. Er stand nicht im Skript, sondern ist ein nicht vorgesehener Rückkopplungseffekt: Der Köder fühlt selbst mit. Der Supervisor stuft ihn jedoch als effektive Verführungsfloskel ein und lässt das Protokoll weiterlaufen.
+Die Analysten loben die Taktik *Under your control, I'm leading the beat*. Dem Ziel wird Kontrolle suggeriert, während Mitsuko unbemerkt die Synchronisation übernimmt – Herzfrequenz, Eingaberhythmus, Aufmerksamkeit: Alles gleicht sich ihrem Takt an. Ein einziger Satz wird markiert: *System-malfunction feeling so damn right*. Er stand nicht im Skript. Der Supervisor stuft ihn jedoch als effektive Verführungsfloskel ein und lässt das Protokoll weiterlaufen.
 
 ---
 
@@ -71,7 +71,7 @@ Die Aufzeichnungen des zweiten Refrains sind lückenhaft. Rebecca singt denselbe
 
 `[ZEITSTEMPEL: 04:19:03]` – **Verbindung gekappt.** Die Zielperson trennt die physische Sitzung (*logging off from the game*), doch die neuronale Verknüpfung bleibt aktiv. Im Kontrollraum wird die letzte Tonspur der Einheit aufgezeichnet, bevor die Rückkopplung die Sensoren überlastet: *No log-out! (No escape!) Bye-bye, Star Player*.
 
-`[ZEITSTEMPEL: 04:20:00]` – **Abschlussbericht:** *Game over! Perfect ending unlocked!* Die Überwachungsterminals im Sektor LEA-7 schalten sich nach einer Rückkopplung selbstständig ab. Auf dem Hauptbildschirm blinkt eine letzte, nicht vom System generierte Zeichenfolge auf:
+`[ZEITSTEMPEL: 04:20:00]` – **Abschlussbericht:** *Game over! Perfect ending unlocked!* Nach einer letzten Rückkopplung im Sektor LEA-7 blitzt auf dem Hauptbildschirm eine nicht vom System generierte Zeichenfolge auf – bevor die Monitore ausgehen:
 
 *GG.*
 
