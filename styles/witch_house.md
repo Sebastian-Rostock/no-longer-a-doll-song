@@ -93,24 +93,12 @@ warm mid-range ghost vocals, hushed and close-mic;
 ![](covers/witch_house_2.webp)
 
 ````text
-SUBJECT:
-Rebecca from Once Human — use the attached reference image for face, hairstyle and complete outfit (outfit styled darker in cyber-goth fashion: matte black latex accents, sheer black mesh layers, silver occult chain jewelry). Her eyes are OPEN, half-lidded and hypnotic, staring directly into the viewer with a calm, predatory-playful confidence and a faint knowing smile. Upper body and face centered, slight head tilt, one hand raised at chest height with fingers spread as if casting a quiet hex. No microphone.
-
-ENVIRONMENT:
-A nocturnal Red Sands desert merging into the decaying concrete ruins of LEA Labs under a black-violet sky. Behind her floats a giant glitching ritual circle made of inverted triangles (▼), sigils and sci-fi targeting HUD brackets, alongside a cracked glass containment cylinder half-buried in the dark sand. Faint sand dust drifts through the air.
-
-LIGHT & FX:
-Cold violet rim light from behind, crimson underglow rising from the red sand. Dark violet stardust mist curls subtly behind her shoulders in the faint silhouette of elegant demonic wings. VHS noise, chromatic aberration, scanline glitches and small shimmering sparkle bursts at the edges.
-
-COLOR PALETTE:
-Void black #0A0710, deep violet #3B1A5C, ritual crimson #8C1C2E, ghost lilac #B9A3D9, glitch cyan accent #4FE3E0 (sparingly).
-
-TYPOGRAPHY:
-Title "NO LONGER A DOLL" in sharp, thin, wide-spaced occult sans-serif, all caps, framed by small ▼ symbols, placed at the top, slightly glitched horizontally.
-Tagline "FROM LEA LABS..." in small monospace HUD font at the bottom, crimson red, with a blinking-cursor bracket.
-
-STYLE:
-Witch house / cyber goth single cover, square 1:1, dark ritual club aesthetic, cinematic semi-realistic digital painting with photographic skin detail, high contrast, grainy analog texture, haunting yet seductive.
+SUBJECT: Rebecca from Once Human — use the attached reference image for face, hairstyle and complete outfit (outfit styled darker in cyber-goth fashion: matte black latex accents, sheer black mesh layers, silver occult chain jewelry). Her eyes are OPEN, half-lidded and hypnotic, staring directly into the viewer with a calm, predatory-playful confidence and a faint knowing smile. Upper body and face centered, slight head tilt, one hand raised at chest height with fingers spread as if casting a quiet hex. No microphone.
+ENVIRONMENT: A nocturnal Red Sands desert merging into the decaying concrete ruins of LEA Labs under a black-violet sky. Behind her floats a giant glitching ritual circle made of inverted triangles (▼), sigils and sci-fi targeting HUD brackets, alongside a cracked glass containment cylinder half-buried in the dark sand. Faint sand dust drifts through the air.
+LIGHT & FX: Cold violet rim light from behind, crimson underglow rising from the red sand. Dark violet stardust mist curls subtly behind her shoulders in the faint silhouette of elegant demonic wings. VHS noise, chromatic aberration, scanline glitches and small shimmering sparkle bursts at the edges.
+COLOR PALETTE: Void black #0A0710, deep violet #3B1A5C, ritual crimson #8C1C2E, ghost lilac #B9A3D9, glitch cyan accent #4FE3E0 (sparingly).
+TYPOGRAPHY: Title "NO LONGER A DOLL" in sharp, thin, wide-spaced occult sans-serif, all caps, framed by small ▼ symbols, placed at the top, slightly glitched horizontally. Tagline "FROM LEA LABS..." in small monospace HUD font at the bottom, crimson red, with a blinking-cursor bracket.
+STYLE: Witch house / cyber goth single cover, square 1:1, dark ritual club aesthetic, cinematic semi-realistic digital painting with photographic skin detail, high contrast, grainy analog texture, haunting yet seductive.
 ````
 
 #### Variante 02
@@ -119,26 +107,14 @@ Witch house / cyber goth single cover, square 1:1, dark ritual club aesthetic, c
 ![](covers/witch_house_4.webp)
 
 ````text
-SUBJECT:
-Rebecca from Once Human — use the attached reference image for face, hairstyle and complete outfit (outfit may be styled darker in cyber-goth fashion: matte black latex accents, sheer black mesh layers, silver occult chain jewelry). Her eyes are OPEN, half-lidded and hypnotic, staring directly into the viewer with a calm, predatory-playful confidence and a faint knowing smile. Upper body and face centered, slight head tilt, one hand raised at chest height with fingers spread as if casting a targeting spell.
-
-ENVIRONMENT:
-A nocturnal Red Sands desert under a black-violet sky. Behind her floats a giant glitching ritual circle made of inverted triangles, sigils and sci-fi targeting HUD brackets, merging occult and tech. Faint sand dust drifts through the air.
-
-LIGHT & FX:
-Cold violet rim light, crimson underglow from the sand. A red holographic crosshair hovers softly over the viewer's position (implied, foreground blur). VHS noise, chromatic aberration, scanline glitches and small shimmering hyper-pop sparkle bursts at the edges, like a chorus drop frozen in time.
-
-COLOR PALETTE:
-Void black #0A0710, deep violet #3B1A5C, ritual crimson #8C1C2E, ghost lilac #B9A3D9, glitch cyan accent #4FE3E0 (sparingly).
-
-TYPOGRAPHY:
-Title "NO LONGER A DOLL" in sharp, thin, wide-spaced occult sans-serif, all caps, framed by small ▼ symbols, placed at the top, slightly glitched horizontally.
-Tagline "FROM LEA LABS..." in small monospace HUD font at the bottom, red, with a blinking-cursor bracket.
-
-STYLE:
-Witch house / cyber goth single cover, square 1:1, dark ritual club aesthetic, cinematic semi-realistic digital painting with photographic skin detail, high contrast, grainy analog texture, haunting yet seductive.
+SUBJECT: Rebecca from Once Human — use the attached reference image for face, hairstyle and complete outfit (outfit may be styled darker in cyber-goth fashion: matte black latex accents, sheer black mesh layers, silver occult chain jewelry). Her eyes are OPEN, half-lidded and hypnotic, staring directly into the viewer with a calm, predatory-playful confidence and a faint knowing smile. Upper body and face centered, slight head tilt, one hand raised at chest height with fingers spread as if casting a targeting spell.
+ENVIRONMENT: A nocturnal Red Sands desert under a black-violet sky. Behind her floats a giant glitching ritual circle made of inverted triangles, sigils and sci-fi targeting HUD brackets, merging occult and tech. Faint sand dust drifts through the air.
+LIGHT & FX: Cold violet rim light, crimson underglow from the sand. A red holographic crosshair hovers softly over the viewer's position (implied, foreground blur). VHS noise, chromatic aberration, scanline glitches and small shimmering hyper-pop sparkle bursts at the edges, like a chorus drop frozen in time.
+COLOR PALETTE: Void black #0A0710, deep violet #3B1A5C, ritual crimson #8C1C2E, ghost lilac #B9A3D9, glitch cyan accent #4FE3E0 (sparingly).
+TYPOGRAPHY: Title "NO LONGER A DOLL" in sharp, thin, wide-spaced occult sans-serif, all caps, framed by small ▼ symbols, placed at the top, slightly glitched horizontally. Tagline "FROM LEA LABS..." in small monospace HUD font at the bottom, red, with a blinking-cursor bracket.
+STYLE: Witch house / cyber goth single cover, square 1:1, dark ritual club aesthetic, cinematic semi-realistic digital painting with photographic skin detail, high contrast, grainy analog texture, haunting yet seductive.
 ````
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Darkwave Trip-Hop*)](darkwave_trip_hop.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

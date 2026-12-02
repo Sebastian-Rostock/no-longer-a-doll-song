@@ -8,6 +8,27 @@ Nostalgisch, pulsierend, geheimnisvoll und nächtlich. Dieser Stil greift die 80
 ---
 
 TODO
+2c (normal, treibend, ohne pointe)
+    erstmal keinen fehler gehört
+
+2b (geflüstert, geheimnisvoll, treibend)
+    tf deutlich rewrites
+
+2d (flach, wenig emo)
+    my human,  
+
+2a (guter anfang) WEG
+
+1d (leichtes tempo problem)
+    fehlerfrei
+
+1c  (sanftes intro)
+    
+
+1b
+
+1a
+
 
 ## Tracks & Style-Prompts
 
@@ -36,12 +57,12 @@ Outrun darksynth meets dreamy 80s pop, pulsing analog synthesizers, shimmering r
 ![](covers/dark_retro_synthwave_1.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a sleek 1980s dark-violet bomber jacket over a high-neck black bodysuit). Her eyes are OPEN, calm, enigmatic and alluring, seated in the passenger seat of a retro 1980s sports car at night, turning her head toward the viewer with a subtle, mysterious half-smile. No microphone.
-ENVIRONMENT: Inside a vintage 80s cockpit at night; glowing green-and-amber analog dashboard gauges and a retro cassette car stereo tuned to "97.7 FM" illuminate the dark interior, while the rain-streaked window reveals the blurred neon-violet horizon of Red Sands outside.
-LIGHT & FX: Nostalgic 1980s neon magenta and cyan dashboard glow reflecting off her porcelain skin and dark hair, soft VHS scanline bloom, subtle magenta stardust particles drifting across the windshield glass, 35mm film grain.
-COLOR PALETTE: Midnight Asphalt #0B0A14, Retro Magenta #EC4899, Dashboard Amber #F59E0B, Cyber Teal #06B6D4, Chrome Violet #A78BFA.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-gradient italic sans-serif with a subtle neon magenta outline, placed in the top-left corner. Tagline "sparkling in the night..." in thin retro digital monospace at the bottom.
-STYLE: 80s dark retro synthwave album cover, square 1:1, authentic 1980s neo-noir film still aesthetic, atmospheric, hypnotic and nostalgic.
+SUBJECT: Mitsuko from Once Human — use the attached reference image for face and hairstyle (wearing a sleek 1980s dark-violet leather jacket over a black turtleneck, silver rings). Her eyes are OPEN, half-lidded, calm and hypnotic, leaning casually inside an illuminated vintage glass phone booth with the heavy black handset held loosely to her ear, looking directly at the viewer with a faint, knowing smile. Medium portrait framing, no microphone.
+ENVIRONMENT: A lonely, retro 1980s neon-lit glass phone booth standing beside a dark desert highway in Red Sands at night; a weathered roadside sign reading "RED SANDS" and distant monolithic silhouettes fade into the dark violet horizon behind her.
+LIGHT & FX: Warm magenta and cyan neon tube glow from inside the phone booth illuminating her porcelain skin, contrasting with the deep midnight blue desert night. Fine violet stardust sparks drift along the telephone cord and glass panes like static electricity. Subtle 1980s VHS bloom and 35mm film grain.
+COLOR PALETTE: Midnight Indigo #090A14, Neon Magenta #EC4899, Electric Cyan #06B6D4, Warm Booth Amber #F59E0B, Stardust Violet #9333EA.
+TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-metallic italic sans-serif with a glowing magenta outline, placed in the top-left corner. Tagline "whispering your name..." in thin retro digital monospace near the bottom.
+STYLE: 80s dark retro synthwave single cover, square 1:1, authentic 1980s neo-noir night photography, sharp focus on her face, atmospheric and nostalgic.
 ````
 
 #### Variante 02
@@ -49,36 +70,27 @@ STYLE: 80s dark retro synthwave album cover, square 1:1, authentic 1980s neo-noi
 ![](covers/dark_retro_synthwave_2.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a sleek 1980s black satin trench coat with upturned collar). Her eyes are OPEN, cool, hypnotic and mysterious, leaning slightly forward in the dim glow of a wall of vintage 1980s CRT computer monitors, one gloved hand resting lightly on a glowing green-and-magenta console. No microphone.
-ENVIRONMENT: A shadowy 1980s underground Rosetta research bunker filled with analog tape reels, retro oscilloscope screens, and glowing CRT monitors displaying green waveform lines and faint target reticles.
-LIGHT & FX: Crisp 1980s neon magenta and cyan CRT screen glow across her porcelain skin, subtle VHS horizontal scanlines, chromatic aberration at the frame edges, and fine violet stardust particles floating like static electricity in the dark air.
-COLOR PALETTE: Bunker Black #07080F, CRT Phosphor Cyan #22D3EE, Retro Neon Pink #F43F8E, Tape Reel Amber #D97706, Electric Purple #9333EA.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-metallic italic sans-serif with a glowing pink neon shadow, placed in the top-right corner. Tagline "target is locked..." in glowing retro terminal monospace at the bottom-left.
-STYLE: 80s dark retro synthwave single cover, square 1:1, authentic 1980s sci-fi thriller film still aesthetic, moody, hypnotic and sharp.
+SUBJECT: Mitsuko from Once Human — use the attached reference image for face and hairstyle (wearing an oversized 1980s dark-violet denim jacket with upturned collar, vintage wired foam headphones resting around her neck). Her eyes are OPEN, half-lidded, mischievous and magnetic, standing in front of a rain-streaked neon storefront window at night, one hand resting near a retro cassette player clipped to her belt. Close-up waist-up portrait, no microphone.
+ENVIRONMENT: A moody 1980s nocturnal street corner in front of a dimly lit retro arcade and electronics shop; inside the dark display window behind her sits a small vintage CRT screen glowing softly with a green "97.7 FM" waveform and a tiny plush doll silhouette in the corner.
+LIGHT & FX: Crisp neon pink and electric cyan tube lights casting a sharp shadow of her on the wet brick wall behind her, where two stray wisps of hair and collar edges subtly form the silhouette of small curved horns. Fine rain droplets and subtle VHS scanline texture.
+COLOR PALETTE: Night Brick #0D0B14, Neon Pink #F43F8E, Electric Cyan #22D3EE, Arcade Amber #F59E0B, Deep Purple #6D28D9.
+TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome italic sans-serif with a pink neon glow, placed in the top-right corner. Tagline "no log-out..." in small retro terminal monospace at the bottom-left.
+STYLE: 80s dark retro synthwave single cover, square 1:1, atmospheric 1980s analog film photography, intimate and stylish, no literal horns on her actual head.
 ````
 
-#### Variante 03 (Standard): „Midnight Red Sands“
+#### Variante 03
+
+![](covers/dark_retro_synthwave_3.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a sleek 1980s dark-violet bomber jacket over a high-neck black bodysuit). Her eyes are OPEN, calm, enigmatic and alluring, seated in the passenger seat of a retro 1980s sports car at night, turning her head toward the viewer with a subtle, mysterious half-smile. No microphone.
-ENVIRONMENT: Inside a vintage 80s cockpit at night; glowing green-and-amber analog dashboard gauges and a retro cassette car stereo tuned to "97.7 FM" illuminate the dark interior, while through the rain-streaked window a weathered roadside sign reading "RED SANDS" flashes past against a neon-violet desert horizon.
-LIGHT & FX: Nostalgic 1980s neon magenta and cyan dashboard glow reflecting off her porcelain skin and dark hair, soft VHS scanline bloom, subtle magenta stardust particles drifting across the windshield glass, 35mm film grain.
-COLOR PALETTE: Midnight Asphalt #0B0A14, Retro Magenta #EC4899, Dashboard Amber #F59E0B, Cyber Teal #06B6D4, Chrome Violet #A78BFA.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-gradient italic sans-serif with a subtle neon magenta outline, placed in the top-left corner. Tagline "sparkling in the night..." in thin retro digital monospace at the bottom.
-STYLE: 80s dark retro synthwave album cover, square 1:1, authentic 1980s neo-noir film still aesthetic, atmospheric, hypnotic and nostalgic.
-````
-
-#### Variante 04 (Succubus-Andeutung): „Rosetta CRT-Terminal“
-
-````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a sleek 1980s black satin trench coat with upturned collar). Her eyes are OPEN, half-lidded, cool and hypnotic with a subtle knowing smirk, leaning slightly forward in the dim glow of a wall of vintage 1980s CRT computer monitors, one gloved hand resting lightly on a glowing green-and-magenta console. No microphone.
-ENVIRONMENT: A shadowy 1980s underground Rosetta research bunker filled with analog magnetic tape reels, retro oscilloscope screens, and glowing CRT monitors displaying green waveform lines, a red targeting reticle, and faint stenciled "RST-OMEGA" markings.
-LIGHT & FX: Crisp 1980s neon magenta and cyan CRT screen glow across her porcelain skin; in the dark glossy glass of an adjacent powered-off CRT monitor, two curved wisps of her hair form faint horn-like silhouettes and a soft violet glint shines in her eyes. Subtle VHS horizontal scanlines, chromatic aberration at the frame edges, and fine violet stardust particles floating like static electricity in the dark air.
-COLOR PALETTE: Bunker Black #07080F, CRT Phosphor Cyan #22D3EE, Retro Neon Pink #F43F8E, Tape Reel Amber #D97706, Electric Purple #9333EA.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-metallic italic sans-serif with a glowing pink neon shadow, placed in the top-right corner. Tagline "target is locked..." in glowing retro terminal monospace at the bottom-left.
-STYLE: 80s dark retro synthwave single cover, square 1:1, authentic 1980s sci-fi thriller film still aesthetic, moody, hypnotic and sharp, no literal horns on her actual body.
+SUBJECT: Mitsuko from Once Human — use the attached reference image for face and hairstyle (wearing an 1980s dark satin bomber jacket with retro magenta piping, black jeans, leather gloves). Her eyes are OPEN, alluring and confident, leaning back casually against the hood of a sleek black 1980s sports car with pop-up headlights, arms loosely crossed, gazing straight into the camera with an enigmatic half-smile. Three-quarter portrait framing, no microphone.
+ENVIRONMENT: An empty, rain-slicked desert highway stretching toward a stylized 1980s synthwave horizon with glowing magenta and violet grid reflections on the wet asphalt; a small weathered cassette tape labeled "97.7 FM" rests on the car hood beside her as a subtle easter egg.
+LIGHT & FX: Warm amber headlights and cyan neon rim light cutting through light night mist, reflecting off the wet asphalt and her dark hair. Faint violet stardust particles float lazily in the headlight beams. Subtle 35mm film grain and soft analog halation.
+COLOR PALETTE: Asphalt Black #0B0A14, Retro Magenta #EC4899, Headlight Amber #F59E0B, Cyber Cyan #06B6D4, Deep Violet #4C1D95.
+TYPOGRAPHY: Title "NO LONGER A DOLL" in sleek 1980s chrome-gradient italic sans-serif with a neon pink shadow, placed in the top-center. Tagline "sparkling in the night..." in crisp retro digital monospace at the bottom.
+STYLE: 80s dark retro synthwave album cover, square 1:1, iconic 1980s neo-noir movie poster aesthetic, clean composition, cinematic and stylish.
 ````
 
 ---
 
-Hier geht es zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

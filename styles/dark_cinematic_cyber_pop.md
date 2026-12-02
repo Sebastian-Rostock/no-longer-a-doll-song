@@ -91,4 +91,4 @@ STYLE: Epic, ominous yet alluring cyberpunk boss key art, 1:1.
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Drift / Cyberpunk Phonk*)](drift_cyberpunk_phonk.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

@@ -31,7 +31,7 @@ Cinematic cyber-pop with orchestral hybrid production, punchy percussion mix; hi
 #### Variante 03
 
 [➜ No Longer a Doll (Epic Hybrid Orchestral · Alt 3)](https://suno.com/s/f6JRh9XEzSCYt4Ol)
-*(leider mit kleinem Textfehler bei „“)*
+*(leider mit Textfehler bei „Wiping Stardust“, „Won whom I depend“, „No longer a doll“ und „I finally found the plug“, aber dafür mit viel POWER)*
 
 ````text
 Cinematic cyber-pop with epic hybrid orchestral scale; sidechain-pulsed synth layers; low, dark, gritty female vocals with strained, clipped staccato phrasing opening into affectionate, soaring chorus lifts; taiko ensemble, sweeping strings, powerful brass stabs, triumphant French horns, sweeping synthesizer pads; sweeping 6/8 orchestral lift
@@ -91,4 +91,4 @@ STYLE: Epic cinematic key art, Thomas-Bergersen-style grandeur, ultra-detailed d
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Epic Orchestral DnB*)](epic_orchestral_dnb.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

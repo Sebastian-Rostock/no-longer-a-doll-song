@@ -71,4 +71,4 @@ NEGATIVE: no explicit content.
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Pop / Synth-Orchestral*)](pop_synth_orchestral.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

@@ -81,4 +81,4 @@ STYLE: 90s darkwave trip-hop album cover, square 1:1, atmospheric neo-noir cinem
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Dark-Pop*)](dark_pop.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

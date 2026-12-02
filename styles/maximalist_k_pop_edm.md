@@ -78,4 +78,4 @@ NEGATIVE: No extra faces or people, no microphone, no concert stage.
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Symphonic Gothic Ballad*)](symphonic_gothic_ballad.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

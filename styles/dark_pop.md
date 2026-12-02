@@ -93,4 +93,4 @@ STYLE: Elegant, alluring, slightly uncanny dark-pop cover, beautiful and lovable
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Dreamy Electropop*)](dreamy_electropop.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).

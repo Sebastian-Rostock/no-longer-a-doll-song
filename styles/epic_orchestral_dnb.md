@@ -44,4 +44,4 @@ STYLE: Epic orchestral drum-and-bass album cover, square 1:1, high-velocity sci-
 
 ---
 
-Hier geht es weiter zur [➜ nächsten Musikrichtung (*Indie Bedroom-Pop*)](indie_bedroom_pop.md), zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zum [➜ Songtext als Prompt](../lyrics/lyrics_prompt.md), zurück zu den [➜ Musikrichtungen](styles.md) oder zurück zum [➜ Hauptdokument](../README.md).
