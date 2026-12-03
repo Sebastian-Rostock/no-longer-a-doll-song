@@ -29,7 +29,7 @@ Dabei nutzte ich Google Gemini als Sparringspartner für Musiktheorie, Reim-Fein
 
 ## Vom Textadventure zur Regie: Was dieses Projekt über Handwerk und Psychologie gezeigt hat
 
-Wer programmieren gelernt hat, kennt die Verschiebung von der mühsam gestanzten Lochkarte hin zu Hochsprachen wie Python, in denen wenige Zeilen ganze Systeme bewegen. Niemand trauert dem Stanzen nach, weil erst durch das bessere Werkzeug Platz für größere Ideen entstand. Mit KI-Tools erleben wir gerade denselben Schritt beim Schreiben und Musikmachen: Vieles vom mechanischen Handwerk wird abgenommen, und die eigentliche Arbeit verlagert sich eine Etage höher – **in die Regie**.
+Wer programmieren gelernt hat, kennt die Verschiebung vom mühsamen Assembler hin zu Hochsprachen wie Python, in denen wenige Zeilen ganze Systeme bewegen. Niemand trauert dem manuellen Verschieben von Registern nach, weil erst durch die höhere Abstraktion Platz für größere Ideen entstand. Mit KI-Tools erleben wir gerade denselben Schritt beim Schreiben und Musikmachen: Vieles vom mechanischen Handwerk wird abgenommen, und die eigentliche Arbeit verlagert sich eine Etage höher – **in die Regie**.
 
 Für mich fühlte sich das anfangs an wie ein klassisches Textadventure. Es begann ganz leicht: Ich hatte drei Viertel eines Reimpaars im Kopf, wusste genau, welche Verführung darin stecken sollte, und suchte im offenen Dialog mit der KI nach diesem einen fehlenden Wort, das am Ende noch einmal richtig zuschlägt.
 
