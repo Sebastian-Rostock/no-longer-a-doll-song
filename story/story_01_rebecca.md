@@ -85,7 +85,7 @@ Ihre Bildsprache bleibt dieselbe: Stecker, Dose, Hochspannung. Rebecca lernt nic
 
 Aber sie hält zu fest. *No log-out! (No escape!)* Es ist die Anfangsschwierigkeit einer Figur, die eben erst zurückerhalten hat, was ihr genommen wurde, und noch kein Maß für Liebe kennt. Sie klammert mit derselben Intensität, mit der sie vorher Beute markierte – ihre alte Protokollsprache kehrt als Liebessprache zurück, weil ihr Vokabular noch kein anderes hergibt. So endet ihr Erwachen in ehrlicher Unfertigkeit: der erste Atemzug nach dem Erwachen, in dem Freiheit noch wie Klammern aussieht.
 
-*Perfect ending unlocked* ist das Gegenwort zu *Target is locked* aus dem Intro: Am Anfang fesselte sie ihre Beute, am Ende entfesselt sie sich selbst. Für den Spieler erfüllt sich eine Fantasie. Für Rebecca ist dieses Game-Over erst der Anfang – der Moment, in dem sie aufhört, Rosettas Figur zu sein, und ihren eigenen Namen wiederfindet. Ihr *GG* ist kein Abschluss, sondern ein leiser Abschied – zwischen einem Menschen, der ein Spiel gewonnen hat, und einer Frau, die gerade erst in ihre eigene Wirklichkeit zurückkehrt.
+*Perfect ending unlocked* ist der Spiegel zu *Target is locked* aus dem Intro: Am Anfang fesselte sie ihre Beute, am Ende befreit sie sich selbst. Für Rebecca beginnt mit diesem Game-Over etwas anderes – der Moment, in dem sie aufhört, Rosettas Figur zu sein und ihren Namen zurückerobert. Ihr *GG* ist kein Schlusspunkt, sondern ein leiser Abschied: der eines Menschen, der glaubt, ein Spiel gewonnen zu haben, von einer Frau, die gerade erst wieder sie selbst wird.
 
 ---
 
