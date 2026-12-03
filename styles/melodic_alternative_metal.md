@@ -41,49 +41,43 @@ Melodic alternative metal, modern post-metalcore with clean soaring female vocal
 #### Variante 01
 
 ![](covers/melodic_alternative_metal_1.webp)
+![](covers/melodic_alternative_metal_2.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a distressed dark leather jacket over torn white laboratory fabric, silver rings on her fingers). Her eyes are OPEN, fierce, determined and shining with defiance, standing amidst shattered safety glass with one hand clenched into a fist at her side and wind whipping her hair across her face. No microphone.
-ENVIRONMENT: The wrecked containment chamber of LEA Labs; heavy steel restraint rings hang broken from a shattered glass cylinder behind her, sparks showering from severed overhead cables into dark smoke.
-LIGHT & FX: High-contrast cold steel-blue spotlight from above clashing with fiery amber sparks and a surging wave of violet stardust energy erupting behind her shoulders like jagged, radiant wings of pure power. Gritty cinematic texture and lens dust.
-COLOR PALETTE: Obsidian Steel #0D1015, Spark Amber #F59E0B, Containment Glass Cyan #67E8F9, Surge Violet #9333EA, Ash Grey #475569.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in bold, distressed metallic rock sans-serif with subtle fracture lines, centered at the top. Tagline "OUT OF THE DARK, I'M FINALLY FREE!" in sharp uppercase industrial lettering at the bottom.
-STYLE: Melodic alternative metal album cover, square 1:1, dramatic dark cinematic photography meets hyper-detailed realism, intense and empowering.
+SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing shredded dark tactical layers over torn white fabric, forearms bare, silver rings). Dynamic three-quarter action shot: she is mid-lunge forward, one shoulder driving through a sheet of containment glass that is exploding outward around her in large shards. Her hair is thrown back by the burst of air, jaw set, eyes OPEN and blazing with defiance. Her face stays clean and unmarred. No microphone.
+ENVIRONMENT: Inside the containment bay mid-breach; a red emergency strobe rakes across steel grating, shredded warning tape, a collapsing light rig, and a stenciled "LEA-7" marking on the near wall.
+LIGHT & FX: Frozen shards catching two hard lights — cold white from the breached hall beyond and harsh red emergency strobe from above — with sharp motion blur on the glass and absolute clarity on her face. Fine spray of glass dust and a few sparse violet sparks from a severed cable, nothing more. Heavy 35mm grain, no glowing energy waves, no wings.
+COLOR PALETTE: Obsidian Steel #0D1015, Emergency Red #B91C1C, Cold Bone #E7E5E4, Glass Cyan #A5F3FC (shard edges only), muted Violet Accent #6D28D9 (severed cable only).
+TYPOGRAPHY: Title "NO LONGER A DOLL" in heavy, speed-skewed condensed rock sans-serif with scratched edges, bottom-center. Tagline "HIGH-VOLTAGE POWER…" in sharp uppercase industrial type, top-left, glowing faint amber.
+STYLE: Melodic alternative metal album cover, square 1:1, gritty high-speed concert photography meets hyper-detailed realism, desaturated with a single hot accent, violent and cathartic, no fantasy glow.
 ````
 
 #### Variante 02
 
-![](covers/melodic_alternative_metal_2.webp)
+![](covers/melodic_alternative_metal_3.webp)
+![](covers/melodic_alternative_metal_4.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a dark, weathered asymmetric high-collar coat with silver buckles and torn white inner sleeves). Her eyes are OPEN, blazing with emotion and resolve, head tilted slightly back as wind sweeps her hair upward, one hand raised toward the viewer as glowing violet energy ripples off her fingertips. No microphone.
-ENVIRONMENT: A collapsing concrete laboratory bridge suspended over a swirling chasm of dark clouds and violet stardust storms; broken steel containment chains fall away into the abyss behind her.
-LIGHT & FX: Dramatic chiaroscuro storm lighting with cold silver lightning rim light clashing against surging magenta-violet stardust waves curling behind her shoulders like fierce, tattered wings of light. Flying ash, sparks and cinematic lens flare.
-COLOR PALETTE: Storm Obsidian #090B10, Lightning Silver #E2E8F0, Surge Magenta #E11D8F, Deep Violet #6D28D9, Ember Gold #F59E0B.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sharp, heavy distressed rock serif capitals with subtle metallic bevels, placed at the top-center. Tagline "YOUR DESIRE REWRITES REBECCA'S CODE!" in bold, slightly fractured uppercase industrial typography at the bottom.
-STYLE: Melodic alternative metal album cover, square 1:1, epic dark fantasy-realism meets high-contrast cinematic photography, cathartic and powerful, no literal wings on her actual body.
+SUBJECT: Rebecca from Once Human — use the attached reference image for her exact face, hairstyle and natural skin texture (wearing a scuffed dark leather jacket collar and a torn white laboratory undershirt). Tight close-up portrait, three-quarter face. Her eyes are OPEN, fierce and unblinking, staring straight into the viewer with a hard, defiant calm. Wind pushes loose strands across her cheek. Her face is completely unmarred — no cracks, no glow on the skin. No microphone.
+ENVIRONMENT: Out-of-focus wreckage of the LEA Labs containment bay behind her: a curved shard of broken glass catching one hard highlight, drifting smoke, falling ash. Deep shadow on the right side of the frame.
+LIGHT & FX: Single hard, cold key light from camera left, falling off fast into near-black; a thin amber rim from a distant fire behind her. Fine ash and grit suspended in the beam. Heavy 35mm analog film grain, subtle lens dust, no bloom, no magical particles.
+COLOR PALETTE: Obsidian Steel #0D1015, Cold Bone #E7E5E4, Spark Amber #F59E0B, muted Violet Accent #6D28D9 (only as a faint glint in one iris).
+TYPOGRAPHY: Title "NO LONGER A DOLL" in bold, distressed metallic rock sans-serif with fine fracture lines, bottom-left, all caps. Tagline "MAXIMUM DEGREE…" in thin, wide-tracked industrial uppercase at the top-right.
+STYLE: Melodic alternative metal album cover, square 1:1, gritty analog portrait photography with photographic skin realism, desaturated, high-contrast, intense and human, no fantasy glow, no wings, no horns.
 ````
 
-#### Variante 03 (Standard): „Shattered Containment“
+#### Variante 03
+
+![](covers/melodic_alternative_metal_5.webp)
+![](covers/melodic_alternative_metal_6.webp)
 
 ````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a distressed dark leather jacket over torn white laboratory fabric, silver rings on her fingers). Her eyes are OPEN, fierce, determined and shining with defiance, standing amidst shattered safety glass with one hand clenched into a fist at her side and wind whipping her hair across her face. Her face remains completely unmarred without cracks. No microphone.
-ENVIRONMENT: The wrecked containment chamber of LEA Labs; heavy steel restraint rings hang broken from a shattered glass cylinder marked with a faint stenciled "LEA-7" code behind her, sparks showering into dark smoke as red desert sand blows in through a breached concrete wall.
-LIGHT & FX: High-contrast cold steel-blue spotlight from above clashing with fiery amber sparks and a surging wave of violet stardust energy erupting behind her shoulders like jagged, radiant wings of pure power. Gritty cinematic texture and lens dust.
-COLOR PALETTE: Obsidian Steel #0D1015, Spark Amber #F59E0B, Containment Glass Cyan #67E8F9, Surge Violet #9333EA, Ash Grey #475569.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in bold, distressed metallic rock sans-serif with subtle fracture lines, centered at the top. Tagline "OUT OF THE DARK, I'M FINALLY FREE!" in sharp uppercase industrial lettering at the bottom.
-STYLE: Melodic alternative metal album cover, square 1:1, dramatic dark cinematic photography meets hyper-detailed realism, intense and empowering.
-````
-
-#### Variante 04 (Elektrisch-Gold): „Code Rewritten“
-
-````text
-SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a dark, weathered asymmetric high-collar coat with silver buckles and luminous gold-trimmed inner sleeves). Her eyes are OPEN, blazing with emotion and resolve, head tilted slightly back as wind sweeps her hair upward, one hand raised toward the viewer as fine golden electric arcs ripple across her collarbones, arms and fingertips (leaving her face clean without cracks). No microphone.
-ENVIRONMENT: A collapsing concrete laboratory bridge suspended over a swirling chasm of dark clouds and violet stardust storms; broken steel containment rings fall away into the abyss behind her.
-LIGHT & FX: Dramatic chiaroscuro storm lighting with cold silver lightning rim light clashing against surging golden-amber and violet energy waves curling behind her shoulders like fierce, tattered wings of light. Flying ash, sparks and cinematic lens flare.
-COLOR PALETTE: Storm Obsidian #090B10, Electric Gold #FFC83D, Lightning Silver #E2E8F0, Surge Violet #6D28D9, Ember Gold #F59E0B.
-TYPOGRAPHY: Title "NO LONGER A DOLL" in sharp, heavy distressed rock serif capitals with subtle metallic gold bevels, placed at the top-center. Tagline "YOUR DESIRE REWRITES REBECCA'S CODE!" in bold, slightly fractured uppercase industrial typography at the bottom. Small hexagonal gold badge in the lower right reading "5/5 FULL CAPACITY".
-STYLE: Melodic alternative metal album cover, square 1:1, epic dark fantasy-realism meets high-contrast cinematic photography, cathartic and powerful, no literal wings on her actual body.
+SUBJECT: Rebecca from Once Human — use the attached reference image for face and hairstyle (wearing a long, battered dark coat, hood down, shoulders squared). Full-body wide shot, she stands small and alone in the lower third of the frame, back half-turned to the viewer, looking out over the wreckage. No microphone.
+ENVIRONMENT: The breached outer wall of the LEA Labs complex opening onto the Red Sands at night. Torn steel plating, a collapsed antenna mast, a half-buried containment cylinder still faintly lit from inside. Beyond the ruins, an immense flat desert horizon under a low, brooding storm front; broken floodlights flicker along the perimeter.
+LIGHT & FX: Flat, cold moonlight from above with a distant reddish glow bleeding along the storm front at the horizon. A single narrow searchlight beam cuts diagonally across the sand. Wind-driven sand streaks low over the ground, embers of a dying fire near a collapsed checkpoint. Gritty 35mm grain, high dynamic range, no glowing auras.
+COLOR PALETTE: Storm Obsidian #090B10, Ash Grey #475569, Cold Bone #E7E5E4, Ember Orange #C2410C (horizon only), muted Violet Accent #6D28D9 (single faint light in the buried cylinder).
+TYPOGRAPHY: Title "NO LONGER A DOLL" in tall, condensed distressed slab-serif, top-center, all caps. Tagline "THE CURRENT IS RISING…" in small, wide-tracked industrial uppercase, bottom-right.
+STYLE: Melodic alternative metal album cover, square 1:1, bleak cinematic landscape photography, desaturated and atmospheric, immense negative space, hopeless and magnetic, no fantasy elements.
 ````
 
 ---
