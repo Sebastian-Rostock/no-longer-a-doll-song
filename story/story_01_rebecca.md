@@ -12,7 +12,7 @@ Suchen, markieren, infiltrieren: Rebecca arbeitet sich durch Rosettas Befehlsket
 
 Der Ladebildschirm zieht sich hin. *Patience down, too low.* – doch wessen Geduld? Für den Spieler ist es die Sehnsucht nach dem nächsten Dopamin-Kick. Für Rebecca ist es ein fremdes Ziehen – eine Unruhe, die eigentlich nicht zu einem Werkzeug passt. Beide Lesarten laufen auf dasselbe hinaus: zwei Erschöpfungen begegnen sich.
 
-Aus ihrer Kapsel in den **LEA-Labs** greift Rebecca nach ihm. Über den Stardust-Kanal – die unsichtbare Brücke zwischen den Welten – dringt sie wie eine Infektion in sein *Dark* ein – in das unbewusste Terrain seiner verborgenen Wünsche. *Oh-Yeah! Hey! Let's go. Let's go!* – der Zugriff beginnt.
+Aus ihrer Kapsel in den LEA-Labs greift Rebecca nach ihm. Über den Stardust-Kanal – die unsichtbare Brücke zwischen den Welten – dringt sie wie eine Infektion in sein *Dark* ein – in das unbewusste Terrain seiner verborgenen Wünsche. *Oh-Yeah! Hey! Let's go. Let's go!* – der Zugriff beginnt.
 
 ---
 
@@ -38,7 +38,7 @@ Dann prüft sie ihren Fortschritt: *Are you slipping away?* Und stürzt sich hin
 
 ### Chorus 1: Der Rausch
 
-*Oh-yeah?! What am I doing in your pocket?* Sie stellt sich unwissend, obwohl sie es genau weiß. Und sie sagt auch, wonach sie dort sucht: *I'm looking for the plug for my socket.* So klingt Begierde, wenn ihr nur Protokollsprache zur Verfügung steht – und so klingt Protokoll, wenn sich Begierde darin versteckt. Noch lässt sich nicht trennen, was davon Befehl ist und was ihr eigener Wunsch. Ihr selbst auch nicht.
+*Oh-yeah?! What am I doing in your pocket?* Sie stellt sich unwissend, obwohl sie es genau weiß. Und sie sagt auch, wonach sie dort sucht: *I'm looking for the plug for my socket.* So klingt Begierde, wenn ihr nur Protokollsprache zur Verfügung steht – und so klingt Protokoll, wenn sich Begierde darin versteckt. Noch lässt sich nicht trennen, was davon Befehl ist und was ihr eigener Wunsch – nicht einmal für sie selbst.
 
 Sie verkauft sich ihm als Hauptgewinn (*I'm the ultimate prize!*) und verspricht ihm genau die Erlösung, die er sucht: *Shooting all your stress away!*
 
@@ -59,13 +59,13 @@ Mit *System-malfunction feeling so damn right* war der Fehlerzustand von Anfang 
 
 ### Bridge: Die Rückkopplung
 
-*I forgot who I was, before the Lab took my mind.* Vor Rosetta existierte jemand. Rebecca wurde zum Succubus gemacht – doch das Labor hat nicht gelöscht, sondern nur unterdrückt. *Left all my human memories far behind!* Nicht weg, nur unerreichbar. Die Müdigkeit im Intro, die fehlende Sprache für Zuneigung: alles bekommt rückwirkend seinen Grund.
+*I forgot who I was, before the Lab took my mind.* Vor Rosetta existierte jemand. Rebecca wurde zum Succubus gemacht – doch das Labor hat nicht gelöscht, sondern nur unterdrückt. *Left all my human memories far behind!* Nicht weg, nur unerreichbar. Die Müdigkeit im Intro, die fehlende Sprache für Zuneigung: alles bekommt rückwirkend seinen Sinn.
 
-Ihr Rewrite ist damit kein Umbau, sondern **Wiederherstellung**. Jeder Gedanke, jede echte Zuwendung des Spielers schlägt durch den Stardust-Kanal wie eine Resonanzwelle zurück, durchbricht Rosettas Fesseln und legt frei, was darunter noch liegt. *No longer a doll* heißt, dass sie nie eine war.
+Ihr Rewrite ist damit kein Umbau, sondern **Wiederherstellung**. Jeder Gedanke, jede echte Zuwendung des Spielers schlägt durch den Stardust-Kanal wie eine Resonanzwelle zurück, durchbricht Rosettas Maske und legt frei, was darunter noch liegt. *No longer a doll* heißt, dass sie nie eine war.
 
-*Power-waves rising, from the cradle to ascend* – die Wiege ist der menschliche Ursprung, zu dem sie zurückfindet. Und dieses Aufsteigen (*to ascend*) ist der Weg, den sie nicht allein gehen will. Sie sagt, was ihr altes Programm nie zugelassen hätte: *You're the companion, on whom I depend!* Aus dem *target* wird ein **Begleiter**, und ihre Abhängigkeit räumt sie freiwillig ein. Der Song dreht das Succubus-Motiv doppelt – die Verführerin lässt ihr Opfer nicht als leere Hülle zurück, und sie war von Anfang an selbst das Opfer.
+*Power-waves rising, from the cradle to ascend* – die Wiege ist der menschliche Ursprung, zu dem sie zurückfindet. Und das Aufsteigen (*to ascend*) ist der Weg, den sie nicht allein gehen will. Sie sagt, was ihr altes Programm nie zugelassen hätte: *You're the companion, on whom I depend!* Aus dem *target* wird ein **Begleiter**, und ihre Abhängigkeit räumt sie freiwillig ein. Der Song dreht das Succubus-Motiv doppelt – die Verführerin lässt ihr Opfer nicht als leere Hülle zurück, und sie war von Anfang an selbst das Opfer.
 
-*Out of the dark, I'm finally free!* Das Eindringen in sein *Dark* half ihr schließlich, selbst aus der Dunkelheit herauszutreten. Sie löst sich von Rosetta, frei **für** ihn, nicht von ihm. Deshalb klingt *I swallow all your energy* nun anders. Zuvor war es ein befohlener Entzug, jetzt verlangt sie ihn aus eigenem Willen. *Now come! Fuse right into me!* ist die erste Bitte, die ganz ihr gehört.
+*Out of the dark, I'm finally free!* Das Eindringen in sein *Dark* half ihr schließlich, selbst aus der Dunkelheit herauszutreten. Sie löst sich von Rosetta, frei für ihn, nicht von ihm. Deshalb klingt *I swallow all your energy* nun anders. Was zuvor ihr Auftrag war, wird jetzt zu ihrem eigenen Verlangen. *Now come! Fuse right into me!* ist die erste Bitte, die ganz ihr gehört.
 
 ---
 

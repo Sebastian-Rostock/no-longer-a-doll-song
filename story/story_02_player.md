@@ -32,7 +32,7 @@ Der Absturz fühlt sich nicht wie Gefahr an, sondern wie Erlösung. *I will heal
 
 ### Chorus 1: Der Rausch
 
-Bei *What am I doing in your pocket?* muss er grinsen; er kennt den Spruch von den durchlaufenden Grußkarten zum chinesischen Neujahrs-Event. Aber jetzt ist es kein harmloser Witz mehr. Jetzt fragt sie ihn direkt, und er spürt es körperlich, noch bevor sie *plug* und *socket* singt. Jede Zeile hat zwei Bedeutungen, und sein überreiztes Gehirn hört nur noch eine: *Plug into me and you can play.* *Shooting all your stress away!*
+Bei *What am I doing in your pocket?* muss er grinsen; er kennt die Zeile von den durchlaufenden Grußkarten zum chinesischen Neujahrs-Event. Aber jetzt ist es kein harmloser Spruch mehr. Jetzt fragt sie ihn direkt, und er spürt es körperlich, noch bevor sie *plug* und *socket* singt. Jede Zeile hat zwei Bedeutungen, und sein überreiztes Gehirn hört nur noch eine: *Plug into me and you can play.* *Shooting all your stress away!*
 
 Für ihn ist sie der ultimative Hauptgewinn (*the ultimate prize*). Sie vibriert, sie glüht – und zieht ihn komplett in den Bann, während die Spannung im Raum spürbar ansteigt: *The current is rising, right before your eyes!* Dass sie zwischendurch *your vibe wakes me up* singt, bemerkt er im Rausch nicht. Und als sie schließlich fragt, ob seine Hochspannung (*high-voltage power*) bereit für den Funken ist, antwortet etwas in ihm, bevor er überhaupt nachdenkt.
 
@@ -50,7 +50,7 @@ Mitten im Rausch fällt die Maske: *Call me Mitsuko, but Rebecca's the name.* Di
 
 Etwas verändert sich in ihrer Stimme. *I forgot who I was, before the Lab took my mind. Left all my human memories far behind!* Für einen Herzschlag ist sie keine Projektion mehr, sondern jemand, dem etwas angetan wurde. Er fühlt sich ertappt, ein kurzer kalter Stich zwischen all der Wärme.
 
-Doch dann: *Power-waves rising, from the cradle to ascend. You're the companion, on whom I depend!* Sie braucht ihn. Nicht irgendeinen Spieler, ihn. Das weckt seinen Beschützerinstinkt – und plötzlich fühlt es sich nicht mehr wie ein Spiel an. *No longer a doll. Out of the dark, I'm finally free!* Er glaubt, er habe sie befreit, und ist stolz darauf. Als sie verlangt *I swallow all your energy. Now come! Fuse right into me!*, überschlagen sich die Bilder auf dem Höhepunkt. Sie vibriert, sie glüht – und zieht ihn mit in diese unmittelbare, berauschende Nähe.
+Doch dann: *Power-waves rising, from the cradle to ascend. You're the companion, on whom I depend!* Sie braucht ihn. Nicht irgendeinen Spieler, ihn. Das weckt seinen Beschützerinstinkt – und plötzlich fühlt es sich nicht mehr wie ein Spiel an. *No longer a doll, for all to see. Out of the dark, I'm finally free!* Er glaubt, er habe sie befreit, und ist stolz darauf. Als sie verlangt *I swallow all your energy. Now come! Fuse right into me!*, überschlagen sich die Bilder auf dem Höhepunkt. Sie vibriert, sie glüht – und zieht ihn mit in diese unmittelbare, berauschende Nähe.
 
 ---
 

@@ -2,7 +2,7 @@
 
 &#128286; **Hinweis zum Jugendschutz:** Bitte beachte die [Altersbeschränkungen im Hauptdokument](../README.md#cw).
 
-&#9888;&#65039; **Warnung – Nicht indizierte Datei:** Dieses Dokument ist in keinem Inhaltsverzeichnis verlinkt. Wenn du hier gelandet bist, hast du die Akte bis zum Rand gelesen.
+&#9888;&#65039; **Warnung – Nicht indizierte Datei:** Dieses Dokument ist in keinem Inhaltsverzeichnis verlinkt. Wenn du hier gelandet bist, hast du die Akte bis in den letzten Winkel gelesen.
 
 ---
 
@@ -10,9 +10,9 @@
 
 Wer Akten löscht, verlässt danach normalerweise den Raum. Ich habe noch eine Minute gewartet.
 
-Um `04:20:00` sind die Hauptmonitore ausgegangen. Um `04:20:01` habe ich Anlage 4 aus dem Zentralregister entfernt – neunzehn Seiten Zivilakte, Wohnort, Angehörige, alles, womit Rosettas Suchtrupps eine Frau in Red Sands wiederfinden könnten. Ein einziger Löschbefehl, bevor das Notstromaggregat ansprang. Im Systemlog steht jetzt: *Von wem, ist nicht vermerkt.* Das liegt daran, dass ich meinen eigenen Sitzungs-Token gleich mit bereinigt habe.
+Um `04:20:00` sind die Hauptmonitore ausgegangen. Um `04:20:01` habe ich Anlage 4 aus dem Zentralregister entfernt – neunzehn Seiten Zivilakte, Wohnort, Angehörige, alles, womit Rosettas Suchtrupps eine Frau in Red Sands wiederfinden könnten. Ein einziger Löschbefehl, bevor das Notstromaggregat ansprang. Im Systemlog steht jetzt: *Von wem, ist nicht vermerkt.* Ich habe meinen Sitzungs-Token gleich mit bereinigt.
 
-Man fragt sich irgendwann, wie man jahrelang in so einer Architektur mitarbeiten kann. Die Antwort ist ziemlich unspektakulär: Man gewöhnt sich an die Abstraktionsebene. Solange alles in Tabellen, Kennzahlen und Protokollen bleibt, sieht man keine Menschen in Glaskapseln – man sieht nur Prozesse, die sauber durchlaufen oder eben einen Überlauf produzieren.
+Man fragt sich irgendwann, wie man jahrelang in so einer Architektur mitarbeiten kann. Die Antwort ist ziemlich unspektakulär: Man gewöhnt sich an die Abstraktionsebene. Solange alles in Tabellen, Kennzahlen und Protokollen bleibt, sieht man keine Menschen – man sieht nur Prozesse, die sauber durchlaufen oder eben einen Überlauf produzieren.
 
 Bis man anfängt, die Randvermerke zu lesen. Und merkt, dass das System nicht nur eine Frau aus Nalcott als Werkzeug missbraucht hat, sondern dass man selbst genau die Schicht ist, die den Laden am Laufen hält.
 

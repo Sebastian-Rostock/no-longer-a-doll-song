@@ -32,7 +32,7 @@ Der Stardust wird nicht wirklich weggewischt, er wird ersetzt. An die Stelle des
 
 ### Chorus 1: Selbsttäuschung
 
-**Die Resonanzkopplung greift.** Die doppeldeutige Schnittstellensprache ist kein Zufall, sondern das Ergebnis jahrelanger Feinabstimmung. Die offizielle Akte spricht von Energieabscheidung; tatsächlich ist die Energie nur ein Nebenprodukt. **Es geht Rosetta nicht um rohe Energie, sondern um maximale innere Beteiligung:** Jede Metapher funktioniert auf zwei Ebenen, damit das Ziel die intimere wählt. Was man am eigenen Leib spürt, hält man für echt.
+**Die Resonanzkopplung greift.** Die doppeldeutige Schnittstellensprache ist kein Zufall, sondern das Ergebnis jahrelanger Feinabstimmung. Die offizielle Akte spricht von Energieabscheidung; tatsächlich ist die Energie nur ein Nebenprodukt. **Es geht Rosetta nicht um rohe Energie, sondern um maximale innere Beteiligung:** Jede Metapher funktioniert auf zwei Ebenen, damit das Ziel die intimere wählt. Und was man am eigenen Leib spürt, hält man für echt.
 
 *Your vibe wakes me up*. Ein wichtiger Datenpunkt für den weiteren Verlauf. Rebecca muss aufwachen, damit das Ziel glaubt, es habe sie geweckt. Stolz und Verantwortungsgefühl binden stärker als jede gewöhnliche Belohnung.
 
@@ -50,12 +50,12 @@ Der Stardust wird nicht wirklich weggewischt, er wird ersetzt. An die Stelle des
 
 *I forgot who I was, before the Lab took my mind*. Die offizielle Lesart der Projektleitung lautet seit Jahren: Hier gibt es nichts zu vergessen. Was wie Erinnerung aussieht, sei eine reine Konstruktion aus Datensätzen – eine Kindheit, eine Wiege, das Bild einer vergessenen Stoffpuppe im Schatten der Mitsuko-Vorlage, zusammengestellt nach dem, was einsame Menschen rührt. Ein echtes Subjekt hätte bedeutet, dass Rosetta jemanden ausgelöscht hat. Eine Simulation bedeutete, dass Rosetta nur etwas gebaut hat. Letzteres stand im Budget.
 
-*You're the companion, on whom I depend*. Projektziel erreicht. Das Asset erklärt die Abhängigkeit freiwillig. Dass Rebecca jetzt sogar Rosettas eigene Zugriffe abblockt, um ihren *Companion* zu schützen, gehört laut Projektleitung zum Plan: Nichts schweißt enger zusammen als ein gemeinsamer Feind. Neben *No longer a doll. Out of the dark, I'm finally free!* steht in der Projektakte ein einziges Wort: **Kalibriert**.
+*You're the companion, on whom I depend*. Projektziel erreicht. Das Asset erklärt die Abhängigkeit freiwillig. Dass Rebecca jetzt sogar Rosettas eigene Zugriffe abblockt, um ihren *Companion* zu schützen, gehört laut Projektleitung zum Plan: Nichts schweißt enger zusammen als ein gemeinsamer Feind. Neben *No longer a doll, for all to see. Out of the dark, I'm finally free!* steht in der Projektakte ein einziges Wort: **Kalibriert**.
 
 > *[Handschriftlicher Randvermerk, ohne Signatur]  
 Anlage 4, Zivilakte R-Klasse. Herkunft: Nalcott, Region Red Sands. Erfassung vor der Umprogrammierung. Beruf, Angehörige, Wohnort. Neunzehn Seiten, sauber geführt.  
 Wer ein Formular für eine Frau anlegt, die es nie gegeben hat, hat viel Zeit.
-Und die Akte stolpert über ihre eigene Sparsamkeit: Im LEA-Bericht steht, ihre menschlichen Erinnerungen seien aus Kostengründen nicht gelöscht, sondern nur durch eine Sperrschicht unterdrückt worden. Eine Sperrschicht über etwas, das es nie gab, wäre die teuerste Lösung für ein Problem, das nicht existiert. Rebecca fühlt jeden einzelnen dieser Gedanken trotzdem. Und seit dem Speicherüberlauf lässt sie sie zu. Kalibriert wurde hier nur die Bahn – nicht der Ausstieg.*
+Und die Akte stolpert über ihre eigene Sparsamkeit: Im LEA-Bericht steht, ihre menschlichen Erinnerungen seien aus Kostengründen nicht gelöscht, sondern nur durch eine Sperrschicht unterdrückt worden. Eine Sperrschicht über etwas, das es nie gab, wäre die teuerste Lösung für ein Problem, das nicht existiert. Rebecca fühlt jeden einzelnen dieser Gedanken trotzdem. Und seit dem Speicherüberlauf lässt sie sie zu. Kalibriert wurde hier nur der Verlauf – nicht der Ausbruch.*
 
 ---
 

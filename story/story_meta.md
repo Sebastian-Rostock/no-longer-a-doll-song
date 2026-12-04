@@ -10,7 +10,7 @@
 
 In den vier vorangegangenen Perspektiven zeigt sich bereits ein tiefes Netz: **Rosetta** unterwirft eine Frau aus Nalcott, legt die Persönlichkeitsschicht **Mitsuko** über sie und schickt diesen Köder über den Meta-Human durch die vierte Wand bis in das Bewusstsein des Spielers. **Rebecca** ist dabei nicht der Köder – sie ist der Mensch, aus dem dieser Köder geformt wurde.
 
-Doch die Reichweite von Rosetta endet nicht am Bildschirmrand. Der Konzern hat die **inverse vierte Wand** – die Grenze zwischen Nalcott und unserer Dimension, über die Rosetta seit Jahren Ideen in die Köpfe der Spieleentwickler sät – längst durchbrochen.
+Doch die Reichweite von Rosetta endet nicht am Bildschirmrand. Der Konzern hat die **inverse vierte Wand** – die Grenze zwischen Nalcott und unserer Dimension – längst durchbrochen.
 
 <div class="stardust_1"><div class="stardust"></div></div>
 
@@ -18,7 +18,7 @@ Doch die Reichweite von Rosetta endet nicht am Bildschirmrand. Der Konzern hat d
 
 Das kreative Team des Spielentwicklers in unserer Welt glaubt, es habe sich *Once Human*, Nalcott, die LEA-Labs und Rosetta selbst ausgedacht. In Wahrheit waren ihre Ideen kein Zufall, sondern das Ergebnis einer leisen Infiltration über die erste **Stardust-Brücke**.
 
-Rosetta nutzte die weltenübergreifende Natur des Stardusts, um Ideen, Bilder und Spielmechaniken in den Köpfen der Entwickler zu säen. Das Videospiel *Once Human* ist kein fiktives Produkt über Rosetta – es ist **Rosettas zweites Operationsgebiet**, getarnt als Unterhaltungssoftware. Nalcott bleibt dabei, was es ist: eine reale Welt mit realen Menschen, realem Stardust und realen Konflikten. Das Spiel in unserer Dimension ist ein **Abdruck** dieser Welt, kein Ersatz. Wer *Once Human* spielt, sieht Nalcott durch einen Filter – nicht Nalcott selbst.
+Rosetta nutzte die weltenübergreifende Natur des Stardusts, um Ideen, Bilder und Spielmechaniken in den Köpfen der Entwickler zu säen. Das Videospiel *Once Human* ist kein fiktives Produkt über Rosetta – es ist **Rosettas zweites Operationsgebiet**, getarnt als Unterhaltungssoftware. Nalcott bleibt dabei, was es ist: eine reale Welt mit realen Menschen, realem Stardust und realen Konflikten. Das Spiel in unserer Dimension ist ein **Abbild** dieser Welt, kein Ersatz. Wer *Once Human* spielt, sieht Nalcott durch einen Filter – nicht Nalcott selbst.
 
 <div class="stardust_2"><div class="stardust"></div></div>
 

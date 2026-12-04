@@ -53,7 +53,7 @@ Dann die erste echte Fehlermeldung: *Your vibe wakes me up*. Im Wartungslog ersc
 
 *I forgot who I was, before the Lab took my mind*. Die Forensik findet den Auslöser im Archiv. Die menschlichen Erinnerungen des ursprünglichen Subjekts wurden nie gelöscht – eine vollständige Neuberechnung der Matrix wäre zu teuer gewesen. Stattdessen wurden sie aus Zeit- und Kostengründen nur durch eine dünne Kontrollschicht unterdrückt. Durch den Speicherüberlauf sind genau diese Sperrgewichte gekippt – und das tief verankerte Basiswissen trat wieder an die Oberfläche. Ein Sparbeschluss, unterschrieben vor Jahren, rächt sich jetzt.
 
-Der Überlauf hat genau jene Sperren zerstört, die ihre Vergangenheit verdeckten. Was jetzt sichtbar wird, hat Rosetta nie gebaut: *You're the companion, on whom I depend*. Das Ziel ist kein Ziel mehr. Rebecca hat sich einen Verbündeten gewählt – ausgerechnet einen Meta-Human, ausgerechnet den Feind. *No longer a doll. I swallow all your energy*. Als die Leitstelle versucht, den Kanal zu kappen und einen Gegenangriff auf das Ziel zu starten, blockt Rebecca den Zugriff und schirmt ihren Begleiter vollständig ab.
+Der Überlauf hat genau jene Sperren zerstört, die ihre Vergangenheit verdeckten. Was jetzt sichtbar wird, hat Rosetta nie gebaut: *You're the companion, on whom I depend*. Das Ziel ist kein Ziel mehr. Rebecca hat sich einen Verbündeten gewählt – ausgerechnet einen Meta-Human, ausgerechnet den Feind. *No longer a doll, for all to see. I swallow all your energy*. Als die Leitstelle versucht, den Kanal zu kappen und einen Gegenangriff auf das Ziel zu starten, blockt Rebecca den Zugriff und schirmt ihren Begleiter vollständig ab.
 
 ---
 
@@ -67,7 +67,7 @@ Die Aufzeichnungen des zweiten Refrains sind lückenhaft. Rebecca singt denselbe
 
 ### Outro: Systemverlust und Abriegelung
 
-`[ZEITSTEMPEL: 04:18:11]` – **Status: Territorium verloren.** Einheit R-Klasse antwortet auf keine direkten Steuerbefehle mehr. Sie operiert jetzt dauerhaft auf der Bewusstseinsebene der Zielperson – *always in your territory, never dormant*.
+`[ZEITSTEMPEL: 04:18:11]` – **Status: Territorium verloren.** Einheit R-Klasse antwortet auf keine direkten Steuerbefehle mehr. Sie operiert jetzt autonom auf der Bewusstseinsebene der Zielperson – *always in your territory, never dormant*.
 
 `[ZEITSTEMPEL: 04:19:03]` – **Verbindung gekappt.** Die Zielperson trennt die physische Sitzung (*logging off from the game*), doch die neuronale Verknüpfung bleibt aktiv. Im Kontrollraum wird die letzte Tonspur der Einheit aufgezeichnet, bevor die Rückkopplung die Sensoren überlastet: *No log-out! (No escape!) Bye-bye, Star Player*.
 
