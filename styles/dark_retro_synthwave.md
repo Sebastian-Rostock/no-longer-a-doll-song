@@ -7,45 +7,31 @@ Nostalgisch, pulsierend, geheimnisvoll und nächtlich. Dieser Stil greift die 80
 
 ---
 
-TODO
-2c (normal, treibend, ohne pointe)
-    erstmal keinen fehler gehört
-
-2b (geflüstert, geheimnisvoll, treibend)
-    tf deutlich rewrites
-
-2d (flach, wenig emo)
-    my human,  
-
-2a (guter anfang) WEG
-
-1d (leichtes tempo problem)
-    fehlerfrei
-
-1c  (sanftes intro)
-    
-
-1b
-
-1a
-
-
 ## Tracks & Style-Prompts
 
 #### Variante 01
 
-[➜ No Longer a Doll (Dark Retro Synthwave)](#)
+[➜ No Longer a Doll (Dark Retro Synthwave)](https://suno.com/s/4n0Brlp3lKE4ViFN)
 
 ````text
-Dark retro synthwave, 1980s analog sci-fi soundtrack pulse, rolling arpeggiated Juno bassline, gated reverb snare, lush warm analog pads; cool, alluring female vocals with sleek 80s reverb and doubled chorus hooks, hypnotic nocturnal drive, 118 BPM, A minor
+Synthwave, driving 118 BPM pulse; sleek 80s reverb and doubled chorus hooks; rolling arpeggiated Juno bassline, gated reverb snare, lush warm analog pads; cool, alluring female vocals in a dark lower register with stacked harmonies on the hooks
 ````
 
 #### Variante 02
 
-[➜ No Longer a Doll (Dark Retro Synthwave · Alt 2)](#)
+[➜ No Longer a Doll (Dark Retro Synthwave · Alt 2)](https://suno.com/s/C0FQYpKGxXWnXSRs)
 
 ````text
-Outrun darksynth meets dreamy 80s pop, pulsing analog synthesizers, shimmering retro lead melody, crisp electronic drums; smooth, mysterious female vocals with breathy phrasing and soaring melodic chorus, cinematic midnight atmosphere, 122 BPM, F# minor
+Outrun darksynth, warm mid-range female vocals in a smooth, breathy half-spoken talk-sing, opening into a soaring melodic chorus; pulsing analog synthesizers, shimmering retro lead melody, crisp electronic drums; driving 122 BPM pulse in F# minor; cinematic midnight production with a dreamy, mysterious atmosphere
+````
+
+#### Variante 03
+
+[➜ No Longer a Doll (Dark Retro Synthwave · Alt 2)](https://suno.com/s/clPn83NspB43wfYH)
+ *(leider mit Textfehler bei „my human memories“)*
+
+````text
+Outrun darksynth with dreamy 80s pop, pulsing analog synthesizers, shimmering retro lead melody, crisp electronic drums; cinematic midnight production with spacious synth layers and polished electronic mix; smooth, breathy female vocals in a dark lower register, mysterious close phrasing, call-and-response backing voices, soaring melodic chorus; pulsing 122 BPM groove in F# minor
 ````
 
 ---
