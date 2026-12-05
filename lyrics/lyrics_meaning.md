@@ -12,6 +12,15 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 
 ---
 
+> **Kurze Einstiegshilfe für Nicht-Spieler:**
+> * **Meta-Human:** Die Spielfigur – ein Mensch, der durch übernatürliche Kräfte resistent gegen die Verseuchung der Spielwelt ist.
+> * **Deviants (Anomalien):** Übernatürliche Wesen oder beseelte Objekte mit eigenen Fähigkeiten, die der Spieler einfangen und als treue Begleiter in seiner Basis (*Territory*) einsetzen kann.
+> * **Stardust:** Eine außerirdische, kristalline Energiequelle, die die Welt verändert hat – nützlich als Ressource, aber gefährlich für den Verstand (*Sanity*).
+> * **Rosetta:** Der skrupellose Forschungskonzern, der hinter der Katastrophe steckt und Menschen sowie Deviants in geheimen Laboren (*LEA Labs*) für Experimente missbraucht.
+
+---
+
+
 ## Songtext mit Bezug zu *Once Human* bzw. Gaming allgemein
 
 |Nr.|Textzeile|Bedeutung|
@@ -19,8 +28,7 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 ||||
 ||**intro**||
 |1|Target is locked! Yeah, you're the mark!|Dies ist klassisches Gaming-Vokabular für die Zielerfassung.|
-|2|From LEA Labs, straight into your dark. (Aww!)|Das LEA Research Lab ist ein zentraler Dungeon im Spiel.|
-|3|Patience down, too low. (Too low!)|Dies beschreibt sowohl eine niedrige Ausdauer im Spiel als auch die wachsende Ungeduld des Spielers.|
+|2|From LEA Labs, straight into your dark. (Aww!)|Das LEA Research Lab ist ein tief unter der Erde liegender Dungeon im Spiel – zugleich verweist „dark“ auf die bedrohliche Dunkelheit als Spielmechanik.||3|Patience down, too low. (Too low!)|Dies beschreibt sowohl eine niedrige Ausdauer im Spiel als auch die wachsende Ungeduld des Spielers.|
 |4|(Oh-Yeah! Hey!) Let's go. Let's go!|Dies ist ein typischer Gaming-Ausruf zu Beginn einer Runde.|
 ||||
 ||**verse 1**||
@@ -28,9 +36,9 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 |6|Rosetta's little secret, gliding to your hands.|Rosetta ist die feindliche Organisation, deren gefangene Deviants der Spieler einsammelt.|
 |7|Porcelain-skin, yeah, sparkling in the night.|Dies beschreibt das charakteristische Porzellan-Aussehen von Mitsuko und das typische Leuchten von Deviants im Dunkeln.|
 |8|System-malfunction feeling so damn right!|Hier wird ein technischer Glitch oder Systemfehler einer KI beschrieben.|
-|9|A clone with a twist, they call me a doll.|Spielt auf Rosettas Experimente im LEA-Labor (wo Rebecca intern als „Klon“ geführt wird) und auf Mitsukos puppenhafte Erscheinung an.|
+|9|A clone with a twist, they call me a doll.|Spielt auf Rosettas Experimente im LEA-Labor (wo Rebecca intern als „Klon“ geführt wird) und auf Mitsukos Erscheinung als schwebende Porzellanpuppe an.|
 |10|But behind closed doors, I'll give you my all!|–|
-|11|Under your control, I'm leading the beat.|Dies spielt auf die Steuerung des Begleiters durch den Spieler sowie auf Rebeccas Fähigkeit an, in der Basis Musik zu spielen.|
+|11|Under your control, I'm leading the beat.|Spielt auf die Steuerung des Begleiters durch den Spieler sowie auf Rebeccas Fähigkeit an, in der Basis schwebend Musik zu spielen und die Stimmung anderer Deviants zu heben.|
 |12|Matching your rhythm, Stardust in the heat!|Stardust dient im Spiel als zentrale Energie- und Mutationsquelle.|
 ||||
 ||**pre-chorus**||
@@ -56,7 +64,7 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 ||**verse 2**||
 |29|Call me Mitsuko, but Rebecca's the name,|Mitsuko ist die bekannte Fassade nach außen, während Rebecca der eigentliche Ursprung der Figur ist.|
 |30|syncing our minds for this private game.|Hier synchronisieren sich die Beteiligten für eine private Spielsitzung.|
-|31|Got that perfect five-five body on me,|Die Stufe 5/5 markiert die maximale Qualität eines Deviants beim Skill- und Activity-Rating.|
+|31|Got that perfect five-five body on me,|Gefangene Deviants besitzen zwei Werte von 1 bis 5 (Fähigkeits- und Aktivitätsstufe) – die Stufe 5/5 ist der seltene, perfekte „God-Roll“ eines Sammlers.|
 |32|Full capacity, maximum degree!|Dies beschreibt die maximale Kapazität der Deviant-Energie.|
 |33|There's no turning-back on the stardust-road,|Dies steht für den Fortschritt auf der Hauptquest.|
 |34|Your desire rewrites Rebecca's code!|Hier geht es um das Überschreiben von Programmcode und die Anpassung einer KI.|
@@ -178,4 +186,4 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 
 ---
 
-Hier geht es weiter zum [➜ Songtext als Prompt](lyrics_prompt.md), zur [➜ Rebeccas Erwachen](../story/story_01_rebecca.md), zurück zum [➜ Songtext](lyrics_format.md) oder zurück zum [➜ Hauptdokument](../README.md).
+Hier geht es weiter zu [➜ Rebeccas Erwachen](../story/story_01_rebecca.md) oder zurück zum [➜ Hauptdokument](../README.md).
