@@ -35,7 +35,7 @@ Genau diese Dichte an Doppeldeutigkeit – bei der fast jede Zeile in einer Frem
 ||||
 ||**pre-chorus**||
 |13|Your world and mine, begin to intertwine.|Dies verweist auf das Verschmelzen der normalen Spielwelt des Meta-Humans mit der Dimension der Deviants.|
-|14|As your poor sanity, starts to decline.|Der Verstand / die geistige Stabilität (Sanity) ist eine wichtige Überlebensmechanik.|
+|14|As your poor sanity, starts to decline.|Die Vernunft / die geistige Stabilität (Sanity) ist eine wichtige Überlebensmechanik.|
 |15|Oh, I will heal you, gently and kind.|Deviants können die Vernunft und Gesundheit des Spielers regenerieren.|
 |16|Wiping Stardust, out of your mind.|Dies beschreibt die Reinigung von schädlicher Stardust-Kontamination.|
 |17|Go no further! Stay by my side!|„Go no further!“ ist Mitsukos ikonische Warnung, sobald sich der Spieler den Grenzen der Spielwelt nähert. Gleichzeitig verweist die Zeile auf die Begleiter-Mechanik.|
